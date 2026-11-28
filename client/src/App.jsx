@@ -24,6 +24,7 @@ import Watchlist from './pages/Watchlist';
 import Favourites from './pages/Favourites';
 import History from './pages/History';
 import AdminDashboard from './pages/AdminDashboard';
+import HelpCenter from './pages/HelpCenter';
 import NotFound from './pages/NotFound';
 
 function AppContent() {
@@ -60,6 +61,7 @@ function AppContent() {
           <Route path="/compare" element={<Compare />} />
           <Route path="/movies/:id" element={<MovieDetails />} />
           <Route path="/search" element={<Search />} />
+          <Route path="/help" element={<HelpCenter />} />
 
           {/* Authentication Routes */}
           <Route path="/login" element={<Login />} />
