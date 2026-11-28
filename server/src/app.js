@@ -7,6 +7,7 @@ const movieRoutes = require('./routes/movieRoutes');
 const reviewRoutes = require('./routes/reviewRoutes');
 const userListRoutes = require('./routes/userListRoutes');
 const adminRoutes = require('./routes/adminRoutes');
+const feedbackRoutes = require('./routes/feedbackRoutes');
 const { getMoods } = require('./controllers/movieController');
 
 const app = express();
@@ -53,6 +54,7 @@ app.get('/api/moods', getMoods);
 app.use('/api/reviews', reviewRoutes);
 app.use('/api', userListRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/feedback', feedbackRoutes);
 
 // Root informational endpoint
 app.get('/', (req, res) => {
