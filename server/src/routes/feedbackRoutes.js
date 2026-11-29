@@ -4,6 +4,8 @@ const {
   submitFeedback,
   getAllFeedback,
   getFeedbackStats,
+  updateFeedbackStatus,
+  deleteFeedback,
 } = require('../controllers/feedbackController');
 const { protect, admin, optionalAuth } = require('../middleware/authMiddleware');
 
@@ -15,5 +17,7 @@ router.get('/stats', getFeedbackStats);
 
 // Admin-protected feedback management
 router.get('/', protect, admin, getAllFeedback);
+router.patch('/:id/status', protect, admin, updateFeedbackStatus);
+router.delete('/:id', protect, admin, deleteFeedback);
 
 module.exports = router;

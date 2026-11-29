@@ -13,6 +13,10 @@ const feedbackSchema = new mongoose.Schema(
       required: [true, 'Email is required'],
       trim: true,
       lowercase: true,
+      match: [
+        /^\S+@\S+\.\S+$/,
+        'Please provide a valid email address',
+      ],
     },
     category: {
       type: String,

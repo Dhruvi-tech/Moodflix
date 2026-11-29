@@ -32,6 +32,7 @@ const Footer = () => {
               <li><Link to="/moods">Mood Recommender</Link></li>
               <li><Link to="/explore?availabilityType=Public+Domain">Public Domain Classics</Link></li>
               <li><Link to="/explore?availabilityType=Free+Official+Streaming">Free Streaming Hits</Link></li>
+              <li><Link to="/help">Help & FAQ Center</Link></li>
             </ul>
           </div>
 
@@ -55,15 +56,26 @@ const Footer = () => {
               <strong>Evaluation:</strong> CIE-3 Capstone Transformation<br />
               <strong>Stack:</strong> React, Node.js, Express, MongoDB Atlas
             </p>
-            <a
-              href="https://github.com/Dhruvi-tech/Moodflix"
-              target="_blank"
-              rel="noreferrer"
-              className="github-footer-link"
-            >
-              <span>GitHub Repository</span>
-              <ExternalLink size={14} />
-            </a>
+            <div className="flex flex-col gap-2">
+              <a
+                href="https://moodflix-free.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="github-footer-link"
+              >
+                <span>Live Website</span>
+                <ExternalLink size={14} />
+              </a>
+              <a
+                href="https://github.com/Dhruvi-tech/Moodflix"
+                target="_blank"
+                rel="noreferrer"
+                className="github-footer-link"
+              >
+                <span>GitHub Repository</span>
+                <ExternalLink size={14} />
+              </a>
+            </div>
           </div>
         </div>
 

@@ -288,7 +288,43 @@ api.interceptors.response.use(
         });
       }
 
-      // 10. Fallback Guest Login if network offline
+      // 10. Feedback Offline Fallback
+      if (url.includes('/feedback/stats')) {
+        return Promise.resolve({
+          data: {
+            success: true,
+            analytics: {
+              totalFeedback: 0,
+              movieRequests: 0,
+              brokenReports: 0,
+              catalogTotalMovies: fallbackMovies.length,
+              uptimeService: 'MoodFlix Feedback Engine v2.0 (Offline)',
+            },
+          },
+        });
+      }
+
+      if (url.includes('/feedback')) {
+        const method = (config?.method || 'get').toLowerCase();
+        if (method === 'post') {
+          return Promise.resolve({
+            data: {
+              success: true,
+              message: 'Feedback logged in offline mode. Thank you for contributing to MoodFlix!',
+              feedbackId: `offline_${Date.now()}`,
+            },
+          });
+        }
+        return Promise.resolve({
+          data: {
+            success: true,
+            count: 0,
+            feedback: [],
+          },
+        });
+      }
+
+      // 11. Fallback Guest Login if network offline
       if (url.includes('/auth/login')) {
         const mockUser = {
           id: '678900000000000000000002',

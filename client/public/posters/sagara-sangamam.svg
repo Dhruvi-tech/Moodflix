@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg-sagara-sangamam" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(22)">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#0d1324" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="glow1-sagara-sangamam" cx="28%" cy="29%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2-sagara-sangamam" cx="32%" cy="59%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="600" fill="url(#bg-sagara-sangamam)" />
+  <rect width="400" height="600" fill="url(#glow1-sagara-sangamam)" />
+  <rect width="400" height="600" fill="url(#glow2-sagara-sangamam)" />
+
+  <!-- Decorative Cinematic Frame & Motif -->
+  <rect x="18" y="18" width="364" height="564" rx="14" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <circle cx="200" cy="245" r="96" fill="none" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cx="200" cy="245" r="120" fill="none" stroke="#6366f1" stroke-opacity="0.18" stroke-width="1" />
+
+  <!-- Top Badges -->
+  <rect x="36" y="38" width="110" height="24" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" />
+  <text x="91" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="1">TELUGU</text>
+
+  <rect x="292" y="38" width="72" height="24" rx="12" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-opacity="0.6" />
+  <text x="328" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff">1983</text>
+
+  <!-- Center Title Block -->
+  <rect x="30" y="165" width="340" height="215" rx="18" fill="rgba(7, 9, 19, 0.55)" stroke="rgba(255,255,255,0.1)" />
+  <text x="200" y="270" text-anchor="middle" font-family="'Georgia', 'Playfair Display', serif" font-weight="800" font-size="31" fill="#ffffff" letter-spacing="0.5">Sagara Sangamam</text>
+
+  <!-- Accent Divider -->
+  <line x1="130" y1="408" x2="270" y2="408" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Metadata Footer -->
+  <text x="200" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#3b82f6" letter-spacing="1.5">DRAMA • MUSICAL</text>
+  <text x="200" y="472" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#cbd5e1" letter-spacing="1.2">DIR. K. VISWANATH</text>
+
+  <text x="200" y="545" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="rgba(255,255,255,0.5)" letter-spacing="2.5">MOODFLIX EDITION</text>
+</svg>

@@ -16,6 +16,7 @@ import {
   RefreshCw,
   Globe,
   ShieldCheck,
+  Inbox,
 } from 'lucide-react';
 
 const AdminDashboard = () => {
@@ -24,6 +25,7 @@ const AdminDashboard = () => {
   const [moviesList, setMoviesList] = useState([]);
   const [usersList, setUsersList] = useState([]);
   const [reviewsList, setReviewsList] = useState([]);
+  const [feedbackList, setFeedbackList] = useState([]);
   const [activeTab, setActiveTab] = useState('movies');
   const [loading, setLoading] = useState(true);
   const [verifyingLinks, setVerifyingLinks] = useState(false);
@@ -69,11 +71,12 @@ const AdminDashboard = () => {
   const fetchDashboardData = async () => {
     setLoading(true);
     try {
-      const [dashRes, moviesRes, usersRes, revsRes] = await Promise.all([
+      const [dashRes, moviesRes, usersRes, revsRes, feedbackRes] = await Promise.all([
         api.get('/admin/dashboard'),
         api.get('/movies?limit=50&sort=latest'),
         api.get('/admin/users'),
         api.get('/admin/reviews'),
+        api.get('/feedback').catch(() => ({ data: { success: false, feedback: [] } })),
       ]);
 
       if (dashRes.data.success) {
@@ -88,6 +91,9 @@ const AdminDashboard = () => {
       }
       if (revsRes.data.success) {
         setReviewsList(revsRes.data.reviews);
+      }
+      if (feedbackRes.data?.success) {
+        setFeedbackList(feedbackRes.data.feedback || []);
       }
     } catch (err) {
       console.error('Error fetching admin data:', err);
@@ -214,6 +220,29 @@ const AdminDashboard = () => {
     }
   };
 
+  const handleFeedbackStatusChange = async (id, status) => {
+    try {
+      const res = await api.patch(`/feedback/${id}/status`, { status });
+      if (res.data?.success) {
+        setFeedbackList((prev) =>
+          prev.map((item) => (item._id === id ? { ...item, status: res.data.feedback?.status || status } : item))
+        );
+      }
+    } catch (err) {
+      alert(err.response?.data?.message || 'Failed to update feedback status');
+    }
+  };
+
+  const handleDeleteFeedback = async (id) => {
+    if (!window.confirm('Delete this feedback submission?')) return;
+    try {
+      await api.delete(`/feedback/${id}`);
+      setFeedbackList((prev) => prev.filter((item) => item._id !== id));
+    } catch (err) {
+      alert(err.response?.data?.message || 'Failed to delete feedback');
+    }
+  };
+
   return (
     <div className="admin-page page-wrapper container">
       {/* ── Admin Header ─────────────────────────────────── */}
@@ -291,7 +320,7 @@ const AdminDashboard = () => {
                 </p>
                 {linkVerifyResult && (
                   <p className="text-[11px] text-emerald-400 font-semibold mt-1">
-                    ✓ Audit complete: Checked {linkVerifyResult.totalChecked} movies. Verified: {linkVerifyResult.verifiedCount}, Auto-healed: {linkVerifyResult.updatedCount}.
+                    ✓ Audit complete: Checked {linkVerifyResult.stats?.checkedCount ?? linkVerifyResult.totalChecked ?? 0} movies. Verified: {linkVerifyResult.stats?.verifiedCount ?? linkVerifyResult.verifiedCount ?? 0}, Flagged: {linkVerifyResult.stats?.flaggedCount ?? linkVerifyResult.updatedCount ?? 0}.
                   </p>
                 )}
               </div>
@@ -330,6 +359,13 @@ const AdminDashboard = () => {
               className={`tab-btn ${activeTab === 'reviews' ? 'active' : ''}`}
             >
               <MessageSquare size={16} /> Review Moderation ({reviewsList.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('feedback')}
+              className={`tab-btn ${activeTab === 'feedback' ? 'active' : ''}`}
+            >
+              <Inbox size={16} /> Feedback & Requests ({feedbackList.length})
             </button>
           </div>
 
@@ -475,6 +511,68 @@ const AdminDashboard = () => {
                   ))}
                 </tbody>
               </table>
+            </div>
+          )}
+
+          {/* ── TAB 4: COMMUNITY FEEDBACK & REQUESTS ───────── */}
+          {activeTab === 'feedback' && (
+            <div className="admin-table-container glass-panel animate-fade-in">
+              {feedbackList.length === 0 ? (
+                <div className="p-8 text-center text-sm text-gray-400">
+                  No community feedback or movie requests submitted yet.
+                </div>
+              ) : (
+                <table className="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Sender</th>
+                      <th>Subject / Movie</th>
+                      <th>Message</th>
+                      <th>Rating</th>
+                      <th>Status</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {feedbackList.map((fb) => (
+                      <tr key={fb._id}>
+                        <td>
+                          <span className="badge badge-public-domain">{fb.category}</span>
+                        </td>
+                        <td>
+                          <strong>{fb.name}</strong>
+                          <div className="table-subtext">{fb.email}</div>
+                        </td>
+                        <td>{fb.title || '—'}</td>
+                        <td className="comment-cell" title={fb.message}>{fb.message}</td>
+                        <td>★ {fb.rating || 5} / 5</td>
+                        <td>
+                          <select
+                            value={fb.status || 'pending'}
+                            onChange={(e) => handleFeedbackStatusChange(fb._id, e.target.value)}
+                            className="form-select text-xs py-1 px-2"
+                          >
+                            <option value="pending">pending</option>
+                            <option value="reviewed">reviewed</option>
+                            <option value="resolved">resolved</option>
+                          </select>
+                        </td>
+                        <td>
+                          <button
+                            type="button"
+                            onClick={() => handleDeleteFeedback(fb._id)}
+                            className="btn-table-action btn-danger-action"
+                            title="Delete Feedback"
+                          >
+                            <Trash2 size={16} />
+                          </button>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              )}
             </div>
           )}
         </>

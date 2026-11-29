@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
-import { X, Send, MessageSquare, Film, AlertCircle, CheckCircle2, Sparkles, Star } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { X, Send, AlertCircle, CheckCircle2, Sparkles, Star } from 'lucide-react';
 import api from '../services/api';
+import { useAuth } from '../context/AuthContext';
 
 const CATEGORIES = [
   { id: 'movie-request', label: '🎬 Request a Movie', desc: 'Ask for a missing title' },
@@ -9,18 +10,51 @@ const CATEGORIES = [
   { id: 'general', label: '💬 General Feedback', desc: 'Share your thoughts or UI tips' },
 ];
 
-export default function FeedbackModal({ isOpen, onClose }) {
-  const [category, setCategory] = useState('movie-request');
+export default function FeedbackModal({ isOpen, onClose, initialCategory = 'movie-request', initialTitle = '' }) {
+  const { user } = useAuth();
+  const [category, setCategory] = useState(initialCategory);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [title, setTitle] = useState('');
+  const [title, setTitle] = useState(initialTitle);
   const [message, setMessage] = useState('');
   const [rating, setRating] = useState(5);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
 
+  useEffect(() => {
+    if (isOpen) {
+      setCategory(initialCategory || 'movie-request');
+      setTitle(initialTitle || '');
+      setError('');
+      setSuccess(false);
+      if (user) {
+        setName((prev) => prev || user.name || '');
+        setEmail((prev) => prev || user.email || '');
+      }
+    }
+  }, [isOpen, initialCategory, initialTitle, user]);
+
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
+
+  const resetForm = () => {
+    setCategory(initialCategory || 'movie-request');
+    setName(user?.name || '');
+    setEmail(user?.email || '');
+    setTitle('');
+    setMessage('');
+    setRating(5);
+    setError('');
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -35,38 +69,36 @@ export default function FeedbackModal({ isOpen, onClose }) {
     try {
       // Connects to our backend feedback endpoint
       await api.post('/feedback', {
-        name,
-        email,
+        name: name.trim(),
+        email: email.trim(),
         category,
-        title,
-        message,
+        title: title.trim(),
+        message: message.trim(),
         rating,
       });
 
       setSuccess(true);
       setTimeout(() => {
         setSuccess(false);
-        setName('');
-        setEmail('');
-        setTitle('');
-        setMessage('');
-        onClose();
-      }, 2000);
-    } catch (err) {
-      // Graceful offline fallback in dev mode
-      console.warn('Feedback API note:', err.message);
-      setSuccess(true);
-      setTimeout(() => {
-        setSuccess(false);
+        resetForm();
         onClose();
       }, 1800);
+    } catch (err) {
+      // Surface validation / client errors (4xx); only offline/5xx uses api.js fallback
+      const serverMsg = err.response?.data?.message;
+      setError(serverMsg || 'Unable to submit feedback right now. Please check your details and try again.');
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-fade-in">
+    <div
+      className="fixed inset-0 z-[1100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-fade-in"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
       <div className="relative w-full max-w-lg p-6 bg-slate-900/95 border border-purple-500/30 rounded-2xl shadow-2xl text-slate-100 max-h-[90vh] overflow-y-auto">
         {/* Close Button */}
         <button

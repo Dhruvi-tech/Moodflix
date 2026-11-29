@@ -52,15 +52,16 @@
 
 | Resource | Direct URL Link | Cloud Environment | Status |
 | :--- | :--- | :---: | :---: |
-| 🌐 **Live Web Application** | **[https://moodflix-free.vercel.app](https://moodflix-free.vercel.app)** | Vercel Edge Global | ![Active](https://img.shields.io/badge/Live-10B981?style=flat-square&logo=vercel) |
+| 🌐 **Live Web Application** | **[https://moodflix-free.vercel.app/](https://moodflix-free.vercel.app/)** | Vercel Edge Global | ![Active](https://img.shields.io/badge/Live-10B981?style=flat-square&logo=vercel) |
 | ⚡ **Live Production API** | **[https://moodflix-api.vercel.app/api/health](https://moodflix-api.vercel.app/api/health)** | Vercel Serverless | ![Healthy](https://img.shields.io/badge/200_OK-10B981?style=flat-square) |
 | 🆓 **Legal Free Movies Stream** | **[https://moodflix-free.vercel.app/explore?freeOnly=true](https://moodflix-free.vercel.app/explore?freeOnly=true)** | Verified YouTube / Public Domain | ![222 Films](https://img.shields.io/badge/222_Films-8B5CF6?style=flat-square) |
 | 🎬 **Verified Netflix Stream** | **[https://moodflix-free.vercel.app/explore?platform=Netflix](https://moodflix-free.vercel.app/explore?platform=Netflix)** | Exclusive Netflix Titles | ![104 Films](https://img.shields.io/badge/104_Films-E50914?style=flat-square) |
 | 🍿 **Verified Prime Stream** | **[https://moodflix-free.vercel.app/explore?platform=Amazon%20Prime%20Video](https://moodflix-free.vercel.app/explore?platform=Amazon%20Prime%20Video)** | Exclusive Prime Titles | ![91 Films](https://img.shields.io/badge/91_Films-00A8E1?style=flat-square) |
+| ❓ **Help Center & Feedback** | **[https://moodflix-free.vercel.app/help](https://moodflix-free.vercel.app/help)** | FAQ & Movie Requests | ![Live](https://img.shields.io/badge/Support-A855F7?style=flat-square) |
 
 <br />
 
-<a href="https://moodflix-free.vercel.app">
+<a href="https://moodflix-free.vercel.app/">
   <img src="https://img.shields.io/badge/%E2%96%B6%20%20LAUNCH%20MOODFLIX-E50914?style=for-the-badge&labelColor=0f0c29" alt="Launch MoodFlix" height="44" />
 </a>
 
@@ -127,6 +128,8 @@ Modern commercial streaming platforms lock audiences behind escalating subscript
 | ⚖️ **Movie Comparison Arena** | Multi-slot side-by-side spec comparison table | Compare runtimes, ratings, directors, cast, genres, and streaming availability. |
 | 🎲 **Surprise Me Roulette** | Randomized candidate pool roulette | Spin the dice for instant personalized picks filtered by your platform and vibe. |
 | 👤 **Authentication & Interaction** | JWT, bcryptjs, Context API, Mongoose Schemas | Private watchlists, favourites, history tracking, and user community reviews. |
+| 🖼️ **507 Unique Movie Posters** | Dedicated per-title local `/posters/<slug>` assets | Every single film in the catalog has a unique poster image with zero duplicates. |
+| ❓ **Help Center & Feedback Modal** | `/help` FAQ accordion + `/api/feedback` MongoDB pipeline | Users can request movies, report broken streams, and admins moderate tickets in `/admin`. |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -282,10 +285,10 @@ Moodflix/
 ├── client/                     ← React 18 + Vite 5 SPA Frontend
 │   ├── public/                 ← Static posters & brand SVG assets
 │   ├── src/
-│   │   ├── components/         ← MovieCard, PlatformPreferenceModal, SurpriseModal, Navbar, etc.
+│   │   ├── components/         ← MovieCard, PlatformPreferenceModal, SurpriseModal, FeedbackModal, Navbar, etc.
 │   │   ├── context/            ← React Context (AuthContext, WatchlistContext)
 │   │   ├── data/               ← Resilient offline fallback catalog (507 films)
-│   │   ├── pages/              ← Home, Explore, Moods, MovieDetails, Compare, Watchlist, Admin
+│   │   ├── pages/              ← Home, Explore, Moods, MovieDetails, Compare, Watchlist, HelpCenter, Admin
 │   │   ├── services/           ← Central Axios instance with JWT interceptor
 │   │   ├── utils/              ← platformFilter.js (Strict isolation & URL resolver)
 │   │   ├── App.jsx             ← React Router DOM routing & global preference modal
@@ -297,10 +300,10 @@ Moodflix/
 ├── server/                     ← Node.js & Express REST API Backend
 │   ├── src/
 │   │   ├── config/             ← MongoDB Atlas connection handler
-│   │   ├── controllers/        ← movieController, authController, reviewController, adminController
+│   │   ├── controllers/        ← movieController, authController, reviewController, adminController, feedbackController
 │   │   ├── middleware/         ← JWT auth, role validation, central error handler
-│   │   ├── models/             ← Mongoose Schemas (User, Movie, Review, Watchlist, etc.)
-│   │   ├── routes/             ← Express REST API modular routes
+│   │   ├── models/             ← Mongoose Schemas (User, Movie, Review, Watchlist, Feedback, etc.)
+│   │   ├── routes/             ← Express REST API modular routes (auth, movies, reviews, userList, admin, feedback)
 │   │   ├── seed/               ← Database seed script with 507 verified films
 │   │   ├── app.js              ← Express app, CORS & middleware
 │   │   └── server.js           ← HTTP listener
@@ -364,7 +367,21 @@ All backend endpoints are prefixed with `/api` and return standardized JSON resp
 </details>
 
 <details>
-<summary><b>💚 4. System Health</b> &nbsp;<code>/api/health</code></summary>
+<summary><b>💬 4. Community Feedback & Requests</b> &nbsp;<code>/api/feedback</code></summary>
+<br />
+
+| Method | Endpoint | Description |
+| :---: | :--- | :--- |
+| ![POST](https://img.shields.io/badge/POST-3B82F6?style=flat-square) | `/api/feedback` | 🌍 Public (optional auth): Submits a movie request, broken-link report, mood suggestion, or general feedback. |
+| ![GET](https://img.shields.io/badge/GET-10B981?style=flat-square) | `/api/feedback/stats` | 🌍 Public: Returns feedback analytics and catalog metrics. |
+| ![GET](https://img.shields.io/badge/GET-10B981?style=flat-square) | `/api/feedback` | 🔒 Admin: Lists all feedback submissions with optional category/status filters. |
+| ![PATCH](https://img.shields.io/badge/PATCH-F59E0B?style=flat-square) | `/api/feedback/:id/status` | 🔒 Admin: Updates feedback status (`pending`, `reviewed`, `resolved`). |
+| ![DELETE](https://img.shields.io/badge/DELETE-EF4444?style=flat-square) | `/api/feedback/:id` | 🔒 Admin: Deletes a feedback entry. |
+
+</details>
+
+<details>
+<summary><b>💚 5. System Health</b> &nbsp;<code>/api/health</code></summary>
 <br />
 
 | Method | Endpoint | Description |
@@ -389,8 +406,8 @@ All backend endpoints are prefixed with `/api` and return standardized JSON resp
 
 ```bash
 # 1. Clone the repository
-git clone <your-repository-url>
-cd <project-folder>
+git clone https://github.com/Dhruvi-tech/Moodflix.git
+cd Moodflix
 
 # 2. Setup Backend
 cd server

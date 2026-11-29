@@ -16,6 +16,7 @@ import {
   Search,
   Scale,
   Dices,
+  HelpCircle,
 } from 'lucide-react';
 
 const Navbar = () => {
@@ -70,6 +71,9 @@ const Navbar = () => {
           </Link>
           <Link to="/compare" className={`nav-link ${isActive('/compare') ? 'active' : ''}`}>
             Compare
+          </Link>
+          <Link to="/help" className={`nav-link ${isActive('/help') ? 'active' : ''}`}>
+            Help
           </Link>
           <button
             type="button"
@@ -177,6 +181,9 @@ const Navbar = () => {
             </Link>
             <Link to="/compare" onClick={() => setMobileMenuOpen(false)}>
               <Scale size={18} /> Compare Movies
+            </Link>
+            <Link to="/help" onClick={() => setMobileMenuOpen(false)}>
+              <HelpCircle size={18} /> Help & Feedback
             </Link>
             <button
               type="button"

@@ -324,4 +324,54 @@ describe('MoodFlix REST API Test Suite', async () => {
     const deleteRes = await request('DELETE', `/api/admin/movies/${createdId}`, null, adminToken);
     assert.strictEqual(deleteRes.status, 200);
   });
+
+  test('18. Feedback API: Submit feedback, validate input, fetch stats, and enforce admin RBAC', async () => {
+    // Missing required fields should fail with 400
+    const badRes = await request('POST', '/api/feedback', {
+      name: 'Tester',
+      email: 'tester@example.com',
+    });
+    assert.strictEqual(badRes.status, 400);
+
+    // Valid public submission
+    const createRes = await request('POST', '/api/feedback', {
+      name: 'Integration Tester',
+      email: 'tester@example.com',
+      category: 'movie-request',
+      title: 'Swades (2004)',
+      message: 'Please add Swades to the inspirational mood palette.',
+      rating: 5,
+    });
+    assert.strictEqual(createRes.status, 201);
+    assert.strictEqual(createRes.data.success, true);
+    assert.ok(createRes.data.feedbackId);
+    const createdFeedbackId = createRes.data.feedbackId;
+
+    // Public stats endpoint
+    const statsRes = await request('GET', '/api/feedback/stats');
+    assert.strictEqual(statsRes.status, 200);
+    assert.strictEqual(statsRes.data.success, true);
+    assert.ok(statsRes.data.analytics.totalFeedback >= 1);
+
+    // Regular user cannot read all feedback
+    const forbiddenRes = await request('GET', '/api/feedback', null, userToken);
+    assert.strictEqual(forbiddenRes.status, 403);
+
+    // Admin can list, update status, and delete feedback
+    const listRes = await request('GET', '/api/feedback', null, adminToken);
+    assert.strictEqual(listRes.status, 200);
+    assert.ok(listRes.data.feedback.some((f) => f._id === createdFeedbackId));
+
+    const patchRes = await request(
+      'PATCH',
+      `/api/feedback/${createdFeedbackId}/status`,
+      { status: 'resolved' },
+      adminToken
+    );
+    assert.strictEqual(patchRes.status, 200);
+    assert.strictEqual(patchRes.data.feedback.status, 'resolved');
+
+    const delRes = await request('DELETE', `/api/feedback/${createdFeedbackId}`, null, adminToken);
+    assert.strictEqual(delRes.status, 200);
+  });
 });

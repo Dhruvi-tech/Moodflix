@@ -6,7 +6,7 @@ const seedMovies = [
     "title": "Sholay",
     "slug": "sholay",
     "overview": "After his family is murdered by the notorious bandit Gabbar Singh, former police officer Thakur Baldev Singh enlists two convicted rogues to capture Gabbar alive.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/sholay.jpg",
     "backdrop": "",
     "releaseYear": 1975,
     "genres": [
@@ -79,7 +79,7 @@ const seedMovies = [
     "title": "Pyaasa",
     "slug": "pyaasa",
     "overview": "A disillusioned Urdu poet encounters struggle and callous rejection by publishers until a kind-hearted courtesan helps publish his poignant poems.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/pyaasa.jpg",
     "backdrop": "",
     "releaseYear": 1957,
     "genres": [
@@ -149,7 +149,7 @@ const seedMovies = [
     "title": "Mughal-e-Azam",
     "slug": "mughal-e-azam",
     "overview": "Mughal Prince Salim falls deeply in love with courtesan Anarkali, triggering a monumental feud with his emperor father Akbar.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/mughal-e-azam.jpg",
     "backdrop": "",
     "releaseYear": 1960,
     "genres": [
@@ -220,7 +220,7 @@ const seedMovies = [
     "title": "Anand",
     "slug": "anand",
     "overview": "A terminally ill cancer patient radiates infectious optimism and joy, profoundly transforming the cynical doctor treating him.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/anand.jpg",
     "backdrop": "",
     "releaseYear": 1971,
     "genres": [
@@ -288,7 +288,7 @@ const seedMovies = [
     "title": "Gol Maal",
     "slug": "gol-maal",
     "overview": "A clever job seeker invents a non-existent twin brother to appease his eccentric, mustache-obsessed traditionalist employer.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/gol-maal.jpg",
     "backdrop": "",
     "releaseYear": 1979,
     "genres": [
@@ -355,7 +355,7 @@ const seedMovies = [
     "title": "Chupke Chupke",
     "slug": "chupke-chupke",
     "overview": "A botany professor poses as an eccentric pure-Hindi speaking driver to play a playful prank on his wife's self-righteous brother-in-law.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/chupke-chupke.jpg",
     "backdrop": "",
     "releaseYear": 1975,
     "genres": [
@@ -422,7 +422,7 @@ const seedMovies = [
     "title": "Jaane Bhi Do Yaaro",
     "slug": "jaane-bhi-do-yaaro",
     "overview": "Two struggling professional photographers stumble onto a real political assassination and accidentally drag a corpse across town.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/jaane-bhi-do-yaaro.jpg",
     "backdrop": "",
     "releaseYear": 1983,
     "genres": [
@@ -489,7 +489,7 @@ const seedMovies = [
     "title": "Angoor",
     "slug": "angoor",
     "overview": "Two sets of identical twins separated at birth cross paths in the same city, sparking endless hilarious confusion.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/angoor.jpg",
     "backdrop": "",
     "releaseYear": 1982,
     "genres": [
@@ -556,7 +556,7 @@ const seedMovies = [
     "title": "Deewaar",
     "slug": "deewaar",
     "overview": "Two brothers raised in hardship choose opposite paths: one rises in the underworld while the other becomes an honest police officer.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/deewaar.jpg",
     "backdrop": "",
     "releaseYear": 1975,
     "genres": [
@@ -623,7 +623,7 @@ const seedMovies = [
     "title": "Amar Akbar Anthony",
     "slug": "amar-akbar-anthony",
     "overview": "Three brothers separated in childhood are raised in three different faiths: Hindu, Muslim, and Christian, before destiny reunites them.",
-    "poster": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=500",
+    "poster": "/posters/amar-akbar-anthony.jpg",
     "backdrop": "",
     "releaseYear": 1977,
     "genres": [
@@ -693,7 +693,7 @@ const seedMovies = [
     "title": "3 Idiots",
     "slug": "3-idiots",
     "overview": "Two friends embark on a road trip to find their long-lost college roommate who taught them to chase excellence rather than success.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/3-idiots.jpg",
     "backdrop": "",
     "releaseYear": 2009,
     "genres": [
@@ -766,7 +766,7 @@ const seedMovies = [
     "title": "Dangal",
     "slug": "dangal",
     "overview": "Former wrestler Mahavir Singh Phogat trains his young daughters Geeta and Babita to become world-class gold-medalist wrestling champions.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/dangal.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -838,7 +838,7 @@ const seedMovies = [
     "title": "Taare Zameen Par",
     "slug": "taare-zameen-par",
     "overview": "An imaginative eight-year-old boy struggling in boarding school is discovered by an unconventional art teacher who uncovers his dyslexia.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/taare-zameen-par.png",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -909,7 +909,7 @@ const seedMovies = [
     "title": "Lagaan: Once Upon a Time in India",
     "slug": "lagaan",
     "overview": "In Victorian India, drought-stricken villagers stake their future tax burden on a high-stakes cricket match against haughty British officers.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/lagaan.jpg",
     "backdrop": "",
     "releaseYear": 2001,
     "genres": [
@@ -982,7 +982,7 @@ const seedMovies = [
     "title": "Swades: We, the People",
     "slug": "swades",
     "overview": "A successful NASA scientist returns to an Indian rural village to fetch his childhood nanny and is moved to harness hydroelectric power.",
-    "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "poster": "/posters/swades.jpg",
     "backdrop": "",
     "releaseYear": 2004,
     "genres": [
@@ -1049,7 +1049,7 @@ const seedMovies = [
     "title": "Chak De! India",
     "slug": "chak-de-india",
     "overview": "Ostracized former hockey captain Kabir Khan takes charge of an underfunded, divided women's national hockey team to win the World Cup.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/chak-de-india.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -1116,7 +1116,7 @@ const seedMovies = [
     "title": "Andhadhun",
     "slug": "andhadhun",
     "overview": "A seemingly blind pianist becomes unintentionally entangled in the murder of a former film star and enters a cat-and-mouse nightmare.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/andhadhun.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -1188,7 +1188,7 @@ const seedMovies = [
     "title": "Tumbbad",
     "slug": "tumbbad",
     "overview": "In a rain-drenched Maharashtra village, a man pursues a cursed subterranean treasure guarded by the fallen demon-god Hastar.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/tumbbad.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -1259,7 +1259,7 @@ const seedMovies = [
     "title": "Gangs of Wasseypur",
     "slug": "gangs-of-wasseypur",
     "overview": "A generational coal-mafia blood feud erupts between the ruthless clan of Sardar Khan and corrupt industrialist Ramadhir Singh.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/gangs-of-wasseypur.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -1329,7 +1329,7 @@ const seedMovies = [
     "title": "Zindagi Na Milegi Dobara",
     "slug": "zindagi-na-milegi-dobara",
     "overview": "Three childhood friends embark on an ultimate bachelor road trip across Spain, facing their deepest fears through extreme sports.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/zindagi-na-milegi-dobara.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -1401,7 +1401,7 @@ const seedMovies = [
     "title": "Queen",
     "slug": "queen",
     "overview": "After being dumped a day before her wedding, shy Delhi girl Rani decides to courageously go on her pre-booked solo European honeymoon.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/queen.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -1469,7 +1469,7 @@ const seedMovies = [
     "title": "Udaan",
     "slug": "udaan",
     "overview": "Expelled from boarding school, an aspiring teenage poet is forced to return to Jamshedpur to work in his abusive father's metal factory.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/udaan.jpg",
     "backdrop": "",
     "releaseYear": 2010,
     "genres": [
@@ -1534,7 +1534,7 @@ const seedMovies = [
     "title": "A Wednesday!",
     "slug": "a-wednesday",
     "overview": "An unnamed common man phones Mumbai police headquarters announcing five active bombs, demanding the release of four terror operatives.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/a-wednesday.jpg",
     "backdrop": "",
     "releaseYear": 2008,
     "genres": [
@@ -1601,7 +1601,7 @@ const seedMovies = [
     "title": "Kahaani",
     "slug": "kahaani",
     "overview": "A pregnant London engineer arrives in vibrant Kolkata during Durga Puja searching for her missing husband who everyone claims never existed.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/kahaani.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -1667,7 +1667,7 @@ const seedMovies = [
     "title": "Barfi!",
     "slug": "barfi",
     "overview": "In 1970s Darjeeling, a mute and hearing-impaired young prankster forms sweet emotional bonds with two very different women.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/barfi.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -1734,7 +1734,7 @@ const seedMovies = [
     "title": "Hera Pheri",
     "slug": "hera-pheri",
     "overview": "Two broke tenants and their clumsy landlord answer a cross-connection ransom call from a kidnapper and plot to claim the ransom money.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/hera-pheri.jpg",
     "backdrop": "",
     "releaseYear": 2000,
     "genres": [
@@ -1801,7 +1801,7 @@ const seedMovies = [
     "title": "Phir Hera Pheri",
     "slug": "phir-hera-pheri",
     "overview": "Raju, Shyam and Baburao fall prey to an audacious financial scam promising to double their wealth in 21 days.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/phir-hera-pheri.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -1868,7 +1868,7 @@ const seedMovies = [
     "title": "Andaz Apna Apna",
     "slug": "andaz-apna-apna",
     "overview": "Two daydreaming slackers compete to win the heart of a wealthy heiress while stumbling into an underworld kidnapping scheme.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/andaz-apna-apna.jpg",
     "backdrop": "",
     "releaseYear": 1994,
     "genres": [
@@ -1936,7 +1936,7 @@ const seedMovies = [
     "title": "Welcome",
     "slug": "welcome",
     "overview": "An honest man unwittingly falls in love with the sweet sister of two notorious underworld crime kingpins.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/welcome.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -2003,7 +2003,7 @@ const seedMovies = [
     "title": "Dhamaal",
     "slug": "dhamaal",
     "overview": "Four lazy friends learn about a secret fortune buried in Goa from a dying mobster and race a determined police inspector to claim it.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/dhamaal.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -2071,7 +2071,7 @@ const seedMovies = [
     "title": "Bhagam Bhag",
     "slug": "bhagam-bhag",
     "overview": "A theatrical troupe traveling to London gets unwittingly framed in a sensational murder and must clear their names.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/bhagam-bhag.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -2138,7 +2138,7 @@ const seedMovies = [
     "title": "Chup Chup Ke",
     "slug": "chup-chup-ke",
     "overview": "A debt-ridden young man attempts suicide but is rescued by fishermen who assume he is mute, selling him to work off debt.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/chup-chup-ke.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -2205,7 +2205,7 @@ const seedMovies = [
     "title": "Hungama",
     "slug": "hungama",
     "overview": "A series of mistaken identities unfolds when a small-town girl and two young men rent rooms under false pretenses.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/hungama.jpg",
     "backdrop": "",
     "releaseYear": 2003,
     "genres": [
@@ -2272,7 +2272,7 @@ const seedMovies = [
     "title": "Khosla Ka Ghosla!",
     "slug": "khosla-ka-ghosla",
     "overview": "A mild-mannered middle-class father has his retirement plot stolen by a ruthless builder, prompting his sons to stage an elaborate counter-con.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/khosla-ka-ghosla.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -2340,7 +2340,7 @@ const seedMovies = [
     "title": "Bheja Fry",
     "slug": "bheja-fry",
     "overview": "An arrogant music executive invites an unsuspecting eccentric singer to his house to ridicule him, only to have his entire life turned upside down.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/bheja-fry.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -2405,7 +2405,7 @@ const seedMovies = [
     "title": "Jab We Met",
     "slug": "jab-we-met",
     "overview": "A depressed corporate heir meets a bubbly, talkative Punjabi girl on a night train, who permanently changes his perspective on living.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/jab-we-met.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -2472,7 +2472,7 @@ const seedMovies = [
     "title": "Kal Ho Naa Ho",
     "slug": "kal-ho-naa-ho",
     "overview": "A somber young MBA student living in New York finds love and laughter after meeting her vivacious new neighbor, who conceals a heartbreaking secret.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/kal-ho-naa-ho.jpg",
     "backdrop": "",
     "releaseYear": 2003,
     "genres": [
@@ -2541,7 +2541,7 @@ const seedMovies = [
     "title": "Dil Chahta Hai",
     "slug": "dil-chahta-hai",
     "overview": "Three close college friends navigate differing philosophies on romance, careers, and Goa vacations as adulthood tests their bond.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/dil-chahta-hai.jpg",
     "backdrop": "",
     "releaseYear": 2001,
     "genres": [
@@ -2610,7 +2610,7 @@ const seedMovies = [
     "title": "Rang De Basanti",
     "slug": "rang-de-basanti",
     "overview": "A British filmmaker casts carefree Delhi students in a docudrama on Bhagat Singh, inadvertently awakening their socio-political consciousness.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/rang-de-basanti.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -2681,7 +2681,7 @@ const seedMovies = [
     "title": "Piku",
     "slug": "piku",
     "overview": "An architect daughter drives her hyper-hypochondriac 70-year-old father from Delhi to Kolkata with an exasperated cab owner.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/piku.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -2750,7 +2750,7 @@ const seedMovies = [
     "title": "The Lunchbox",
     "slug": "the-lunchbox",
     "overview": "A mistaken delivery in Mumbai's famously efficient lunchbox delivery system connects a neglected housewife with a lonely widower approaching retirement.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/the-lunchbox.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -2817,7 +2817,7 @@ const seedMovies = [
     "title": "Masaan",
     "slug": "masaan",
     "overview": "Four lives along the sacred river Ganga intersect as they confront prejudice, blackmail, moral policing, and redemption.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/masaan.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -2882,7 +2882,7 @@ const seedMovies = [
     "title": "English Vinglish",
     "slug": "english-vinglish",
     "overview": "A quiet, sweet-tempered homemaker endures small slights for her weak English and secretly enrolls in an English-speaking class in New York.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/english-vinglish.png",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -2962,7 +2962,7 @@ const seedMovies = [
     "title": "Stree",
     "slug": "stree",
     "overview": "In a small town, men live in terror of a female spirit who abducts solitary men at night during annual festivities.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/stree.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -3029,7 +3029,7 @@ const seedMovies = [
     "title": "Article 15",
     "slug": "article-15",
     "overview": "A high-ranking upright police detective investigates the heinous rape and murder of two teenage Dalit girls in rural Uttar Pradesh.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/article-15.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -3097,7 +3097,7 @@ const seedMovies = [
     "title": "Badhaai Ho",
     "slug": "badhaai-ho",
     "overview": "A 25-year-old corporate worker faces overwhelming social embarrassment when his middle-aged parents announce an unexpected pregnancy.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/badhaai-ho.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -3171,7 +3171,7 @@ const seedMovies = [
     "title": "Bareilly Ki Barfi",
     "slug": "bareilly-ki-barfi",
     "overview": "A free-spirited small-town girl falls in love with the author of an inspiring book, triggering a hilarious love triangle with two printers.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/bareilly-ki-barfi.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -3237,7 +3237,7 @@ const seedMovies = [
     "title": "Vicky Donor",
     "slug": "vicky-donor",
     "overview": "A charming unemployed Delhi youth is persuaded by a quirky fertility doctor to become a sperm donor, complicating his subsequent marriage.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/vicky-donor.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -3303,7 +3303,7 @@ const seedMovies = [
     "title": "Chhichhore",
     "slug": "chhichhore",
     "overview": "After a tragic college entrance failure, a father reunites his old engineering hostel misfit gang to share their journey of resilience.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/chhichhore.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -3377,7 +3377,7 @@ const seedMovies = [
     "title": "Super 30",
     "slug": "super-30",
     "overview": "A brilliant Bihar mathematician overcomes crushing poverty to establish an academy coaching 30 destitute students for competitive IIT exams.",
-    "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "poster": "/posters/super-30.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -3449,7 +3449,7 @@ const seedMovies = [
     "title": "Bhaag Milkha Bhaag",
     "slug": "bhaag-milkha-bhaag",
     "overview": "Overcoming the devastating horrors of Partition, an Indian soldier rises through supreme discipline to become an Olympic running icon.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/bhaag-milkha-bhaag.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -3524,7 +3524,7 @@ const seedMovies = [
     "title": "Sardar Udham",
     "slug": "sardar-udham",
     "overview": "Indian revolutionary Sardar Udham Singh travels to London over two decades to assassinate Michael O'Dwyer for the 1919 massacre.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/sardar-udham.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -3593,7 +3593,7 @@ const seedMovies = [
     "title": "Raazi",
     "slug": "raazi",
     "overview": "An undercover 20-year-old Kashmiri girl is married into a high-ranking Pakistani military family to relay intelligence ahead of the 1971 war.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/raazi.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -3661,7 +3661,7 @@ const seedMovies = [
     "title": "Uri: The Surgical Strike",
     "slug": "uri-the-surgical-strike",
     "overview": "Major Vihaan Singh Shergill leads a covert special forces operation against terror launchpads following an attack on an Indian Army base.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/uri-the-surgical-strike.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -3729,7 +3729,7 @@ const seedMovies = [
     "title": "Shershaah",
     "slug": "shershaah",
     "overview": "The valiant life story of Captain Vikram Batra, from his university romance to his fearless leadership recapturing Point 4875 in Kargil.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/shershaah.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -3797,7 +3797,7 @@ const seedMovies = [
     "title": "Rockstar",
     "slug": "rockstar",
     "overview": "Janardhan Jakhar seeks heartbreak to awaken his musical passion, transforming into Jordan, an iconic rebellious rock star.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/rockstar.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -3864,7 +3864,7 @@ const seedMovies = [
     "title": "Tamasha",
     "slug": "tamasha",
     "overview": "In Corsica, two travelers share an uninhibited bond without revealing identities; years later in Delhi, their structured lives unravel.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/tamasha.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -3931,7 +3931,7 @@ const seedMovies = [
     "title": "Haider",
     "slug": "haider",
     "overview": "A young poet returns to conflict-torn Kashmir to seek answers about his doctor father's sudden disappearance into detention.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/haider.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -4001,7 +4001,7 @@ const seedMovies = [
     "title": "Omkara",
     "slug": "omkara",
     "overview": "Political enforcer Omkara appoints Kesu as his lieutenant, stoking blinding jealousy in ambitious Langda Tyagi.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/omkara.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -4070,7 +4070,7 @@ const seedMovies = [
     "title": "Maqbool",
     "slug": "maqbool",
     "overview": "An ambitious gangster is seduced by his don's mistress into assassinating their boss to assume supreme command.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/maqbool.jpg",
     "backdrop": "",
     "releaseYear": 2003,
     "genres": [
@@ -4139,7 +4139,7 @@ const seedMovies = [
     "title": "Kantara",
     "slug": "kantara",
     "overview": "A fiery tribal Kambala champion clashes with an upright forest officer while uncovering an ancient divine folklore spirit of the forest.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/kantara.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -4218,7 +4218,7 @@ const seedMovies = [
     "title": "K.G.F: Chapter 1",
     "slug": "kgf-chapter-1",
     "overview": "In the 1970s, fierce street mercenary Rocky disguises himself as a slave laborer to assassinate the tyrant oppressing the Kolar Gold Fields.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/kgf-chapter-1.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -4294,7 +4294,7 @@ const seedMovies = [
     "title": "K.G.F: Chapter 2",
     "slug": "kgf-chapter-2",
     "overview": "The blood-soaked land of KGF has a new overlord in Rocky, whose name strikes dread in his foes and who faces wrath from ruthless rivals.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/kgf-chapter-2.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -4370,7 +4370,7 @@ const seedMovies = [
     "title": "777 Charlie",
     "slug": "777-charlie",
     "overview": "Dharma, a lonely antisocial worker stuck in a monotonous life, has his world turned upside down after adopting an affectionate abandoned puppy.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/777-charlie.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -4448,7 +4448,7 @@ const seedMovies = [
     "title": "Lucia",
     "slug": "lucia",
     "overview": "An insomniac cinema usher takes an experimental drug that blurs the boundary between his waking reality and glamorous dream existence.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/lucia.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -4518,7 +4518,7 @@ const seedMovies = [
     "title": "Ulidavaru Kandanthe",
     "slug": "ulidavaru-kandanthe",
     "overview": "A coastal crime incident during the Krishna Janmashtami festival is investigated by a journalist, unraveling five conflicting accounts.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/ulidavaru-kandanthe.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -4587,7 +4587,7 @@ const seedMovies = [
     "title": "U-Turn",
     "slug": "u-turn",
     "overview": "A journalism intern investigating traffic rule violators on a flyover is horrified when every motorist she contacts is found dead.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/u-turn.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -4658,7 +4658,7 @@ const seedMovies = [
     "title": "Thithi",
     "slug": "thithi",
     "overview": "In a remote Mandya village, the passing of a 101-year-old grandfather sets off hilarious subplots over eleven days until the funeral.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/thithi.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -4724,7 +4724,7 @@ const seedMovies = [
     "title": "RangiTaranga",
     "slug": "rangitaranga",
     "overview": "A reclusive novelist and his pregnant wife move to her ancestral village Kamarottu, where supernatural rituals conceal real danger.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/rangitaranga.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -4791,7 +4791,7 @@ const seedMovies = [
     "title": "Dia",
     "slug": "dia",
     "overview": "An introverted young woman falls in love with her senior, only for tragedy and surprising reunions to test her emotional endurance.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/dia.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -4859,7 +4859,7 @@ const seedMovies = [
     "title": "Bell Bottom",
     "slug": "bell-bottom",
     "overview": "Detective Diwakar, who dreamed of solving mysteries since childhood, takes on a baffling police station robbery case.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/bell-bottom.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -4930,7 +4930,7 @@ const seedMovies = [
     "title": "Garuda Gamana Vrishabha Vahana",
     "slug": "garuda-gamana-vrishabha-vahana",
     "overview": "Two close brothers-in-arms dominate the coastal underworld until escalating violence and ego tear their bond into lethal conflict.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/garuda-gamana-vrishabha-vahana.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -4999,7 +4999,7 @@ const seedMovies = [
     "title": "Sarkari Hi. Pra. Shaale, Kasaragodu",
     "slug": "sarkari-hi-pra-shaale",
     "overview": "A group of mischievous schoolkids in Kasaragod unite with an eccentric social activist to prevent their historic Kannada school from closing.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/sarkari-hi-pra-shaale.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -5067,7 +5067,7 @@ const seedMovies = [
     "title": "Kirik Party",
     "slug": "kirik-party",
     "overview": "A carefree gang of engineering students navigate love, heartbreak, and growing responsibility across four unforgettable years.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/kirik-party.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -5137,7 +5137,7 @@ const seedMovies = [
     "title": "Godhi Banna Sadharana Mykattu",
     "slug": "godhi-banna-sadharana-mykattu",
     "overview": "A busy careerist son frantically searches for his missing Alzheimer's-afflicted father who has inadvertently crossed paths with criminals.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/godhi-banna-sadharana-mykattu.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -5207,7 +5207,7 @@ const seedMovies = [
     "title": "Kavaludaari",
     "slug": "kavaludaari",
     "overview": "A determined traffic cop obsessed with detective work joins hands with a retired alcoholic inspector to solve a 1970s skeletal puzzle.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/kavaludaari.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -5276,7 +5276,7 @@ const seedMovies = [
     "title": "Avane Srimannarayana",
     "slug": "avane-srimannarayana",
     "overview": "A cunning, corrupt police officer pits rival bandit gangs against each other to claim a long-lost dramatic troupe's gold treasure.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/avane-srimannarayana.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -5352,7 +5352,7 @@ const seedMovies = [
     "title": "Love Mocktail",
     "slug": "love-mocktail",
     "overview": "While rescuing a stranger on a road trip, Adi narrates his emotional romantic history through school, college, and adulthood.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/love-mocktail.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -5420,7 +5420,7 @@ const seedMovies = [
     "title": "Rathnan Prapancha",
     "slug": "rathnan-prapancha",
     "overview": "A frustrated middle-class insurance agent discovers he was adopted and embarks on a pan-state quest to trace his maternal heritage.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/rathnan-prapancha.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -5488,7 +5488,7 @@ const seedMovies = [
     "title": "Gandhadagudi",
     "slug": "gandhadagudi",
     "overview": "The late superstar Puneeth Rajkumar and wildlife filmmaker Amoghavarsha journey through Karnataka's lush forests and coastal islands.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/gandhadagudi.svg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -5557,7 +5557,7 @@ const seedMovies = [
     "title": "Kasturi Nivasa",
     "slug": "kasturi-nivasa",
     "overview": "A noble, philanthropic match manufacturer continues giving away his fortune to those in need, even as selfish relatives strip him of dignity.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/kasturi-nivasa.jpg",
     "backdrop": "",
     "releaseYear": 1971,
     "genres": [
@@ -5622,7 +5622,7 @@ const seedMovies = [
     "title": "Bangaarada Manushya",
     "slug": "bangaarada-manushya",
     "overview": "Rajeeva sacrifices his own comforts to transform his brother's barren land into a prosperous green farming haven for the entire family.",
-    "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "poster": "/posters/bangaarada-manushya.jpg",
     "backdrop": "",
     "releaseYear": 1972,
     "genres": [
@@ -5689,7 +5689,7 @@ const seedMovies = [
     "title": "Babruvahana",
     "slug": "babruvahana",
     "overview": "During the Ashwamedha Yajna, prince Babruvahana unknowingly captures the sacrificial horse of his own legendary father, Arjuna.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/babruvahana.jpg",
     "backdrop": "",
     "releaseYear": 1977,
     "genres": [
@@ -5756,7 +5756,7 @@ const seedMovies = [
     "title": "Mayura",
     "slug": "mayura",
     "overview": "Scholar Mayurasharma takes up weapons against the oppressive Pallavas after facing caste humiliation, founding the legendary Kadamba Empire.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/mayura.jpg",
     "backdrop": "",
     "releaseYear": 1975,
     "genres": [
@@ -5823,7 +5823,7 @@ const seedMovies = [
     "title": "Naagarahaavu",
     "slug": "naagarahaavu",
     "overview": "In historical Chitradurga, a hot-tempered youth Ramachari finds guidance only from his respected teacher Chamayya while defying societal hypocrisies.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/naagarahaavu.jpg",
     "backdrop": "",
     "releaseYear": 1972,
     "genres": [
@@ -5890,7 +5890,7 @@ const seedMovies = [
     "title": "Bhootayyana Maga Ayyu",
     "slug": "bhootayyana-maga-ayyu",
     "overview": "A long-standing bitter feud between two village families is tested to the breaking point when a devastating flood submerges the entire region.",
-    "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "poster": "/posters/bhootayyana-maga-ayyu.jpg",
     "backdrop": "",
     "releaseYear": 1974,
     "genres": [
@@ -5955,7 +5955,7 @@ const seedMovies = [
     "title": "Mungaru Male",
     "slug": "mungaru-male",
     "overview": "Carefree Preetham falls in love with Nandini in the pouring rains of Sakleshpur, only to discover she is already betrothed to another.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/mungaru-male.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -6022,7 +6022,7 @@ const seedMovies = [
     "title": "Raajakumara",
     "slug": "raajakumara",
     "overview": "An adopted son inherits immense wealth and devotes his resources to rescuing a destitute old age home from scheming builders.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/raajakumara.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -6090,7 +6090,7 @@ const seedMovies = [
     "title": "Tagaru",
     "slug": "tagaru",
     "overview": "Ruthless underworld hitman Daali clashes with fearless ACP Shiva, triggering a non-linear cat-and-mouse duel across Bengaluru.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/tagaru.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -6157,7 +6157,7 @@ const seedMovies = [
     "title": "Daredevil Musthafa",
     "slug": "daredevil-musthafa",
     "overview": "In a conservative 1970s town, the solitary Muslim student in college challenges prejudices through a thrilling inter-collegiate cricket match.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/daredevil-musthafa.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -6224,7 +6224,7 @@ const seedMovies = [
     "title": "Hostel Hudugaru Bekagiddare",
     "slug": "hostel-hudugaru-bekagiddare",
     "overview": "On the eve of exams, panicked hostel boys discover their strict warden has apparently committed suicide naming them in his note.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/hostel-hudugaru-bekagiddare.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -6289,7 +6289,7 @@ const seedMovies = [
     "title": "Sapta Saagaradaache Ello - Side A",
     "slug": "sse-side-a",
     "overview": "Manu and Priya dream of a seaside life together until Manu makes a fateful choice to take the blame for a crime.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/sse-side-a.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -6359,7 +6359,7 @@ const seedMovies = [
     "title": "Sapta Saagaradaache Ello - Side B",
     "slug": "sse-side-b",
     "overview": "Released after ten years in prison, Manu attempts to silently rebuild the life of his former lover while protecting another troubled woman.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/sse-side-b.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -6429,7 +6429,7 @@ const seedMovies = [
     "title": "Nayakan",
     "slug": "nayakan",
     "overview": "An orphaned boy flees Bombay and rises to become a revered underworld godfather protecting impoverished slum-dwellers while sacrificing his family.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/nayakan.jpg",
     "backdrop": "",
     "releaseYear": 1987,
     "genres": [
@@ -6498,7 +6498,7 @@ const seedMovies = [
     "title": "Anbe Sivam",
     "slug": "anbe-sivam",
     "overview": "An arrogant commercial ad filmmaker and a scarred, communist union activist get stranded together on a fateful journey from Bhubaneswar to Chennai.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/anbe-sivam.jpg",
     "backdrop": "",
     "releaseYear": 2003,
     "genres": [
@@ -6569,7 +6569,7 @@ const seedMovies = [
     "title": "Thalapathi",
     "slug": "thalapathi",
     "overview": "An abandoned slum vigilante Surya earns the eternal loyalty of underworld chieftain Devaraj, unknowingly opposing his own district collector brother.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/thalapathi.svg",
     "backdrop": "",
     "releaseYear": 1991,
     "genres": [
@@ -6640,7 +6640,7 @@ const seedMovies = [
     "title": "Baashha",
     "slug": "baashha",
     "overview": "Manickam, an unassuming auto driver in Chennai, is forced to shed his peaceful facade when his underworld past as Bombay don Baashha resurfaces.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/baashha.jpg",
     "backdrop": "",
     "releaseYear": 1995,
     "genres": [
@@ -6710,7 +6710,7 @@ const seedMovies = [
     "title": "Vikram Vedha",
     "slug": "vikram-vedha-2017",
     "overview": "A ruthless encounter cop Vikram tracks notorious gangster Vedha, who surrenders voluntarily to riddle him with three moral dilemmas.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/vikram-vedha-2017.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -6781,7 +6781,7 @@ const seedMovies = [
     "title": "Kaithi",
     "slug": "kaithi",
     "overview": "A recently released prisoner drives a lorry loaded with comatose poisoned police officers to the hospital while racing to see his daughter.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/kaithi.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -6852,7 +6852,7 @@ const seedMovies = [
     "title": "Vikram",
     "slug": "vikram-2022",
     "overview": "Special investigator Amar uncovers that a masked vigilante waging war on a ruthless drug cartel is a former black-ops squad leader.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/vikram-2022.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -6926,7 +6926,7 @@ const seedMovies = [
     "title": "Asuran",
     "slug": "asuran",
     "overview": "A meek farmer flees into the wilderness to protect his teenage son after the boy slays an upper-caste landlord in retaliation for a lynching.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/asuran.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -6995,7 +6995,7 @@ const seedMovies = [
     "title": "Jai Bhim",
     "slug": "jai-bhim",
     "overview": "When an innocent tribal man is falsely detained and disappears in custody, human rights lawyer Chandru files a habeas corpus against police conspiracy.",
-    "poster": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "poster": "/posters/jai-bhim.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -7070,7 +7070,7 @@ const seedMovies = [
     "title": "Soorarai Pottru",
     "slug": "soorarai-pottru",
     "overview": "Nedumaaran Rajangam dreams of launching India's first low-cost airline so ordinary poor villagers can afford to fly across the nation.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/soorarai-pottru.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -7144,7 +7144,7 @@ const seedMovies = [
     "title": "96",
     "slug": "96-movie",
     "overview": "Travel photographer Ram reunites with his adolescent love Janu during a 1996 high school reunion, sharing a bittersweet walk down memory lane.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/96-movie.svg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -7212,7 +7212,7 @@ const seedMovies = [
     "title": "Vada Chennai",
     "slug": "vada-chennai",
     "overview": "A skilled young carrom player reluctantly steps into North Chennai's gang wars to shield his seaside neighborhood from greedy developers.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/vada-chennai.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -7279,7 +7279,7 @@ const seedMovies = [
     "title": "Jigarthanda",
     "slug": "jigarthanda-2014",
     "overview": "An aspiring filmmaker secretly stalks a brutal Madurai gangster to write a realistic crime script, but gets caught and forced to make a comedy.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/jigarthanda-2014.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -7349,7 +7349,7 @@ const seedMovies = [
     "title": "Super Deluxe",
     "slug": "super-deluxe",
     "overview": "An unfaithful wife hiding a dead lover, an estranged trans woman meeting her son, and teens hiding an alien corpse intersect in one bizarre day.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/super-deluxe.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -7420,7 +7420,7 @@ const seedMovies = [
     "title": "Pariyerum Perumal",
     "slug": "pariyerum-perumal",
     "overview": "A passionate law student from an oppressed caste struggles against brutal harassment and systemic prejudice to secure equality and dignity.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/pariyerum-perumal.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -7485,7 +7485,7 @@ const seedMovies = [
     "title": "Karnan",
     "slug": "karnan",
     "overview": "A fearless youth in a marginalized rural hamlet takes up arms against systemic police oppression to fight for his people's dignity.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/karnan.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -7554,7 +7554,7 @@ const seedMovies = [
     "title": "Ratsasan",
     "slug": "ratsasan",
     "overview": "An aspiring film director turned police sub-inspector uses his extensive psychopath research to track an elusive killer targeting schoolgirls.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/ratsasan.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -7626,7 +7626,7 @@ const seedMovies = [
     "title": "Thani Oruvan",
     "slug": "thani-oruvan",
     "overview": "An unyielding police officer targets charismatic, ruthless corporate scientist Siddharth Abhimanyu to dismantle systemic medical corruption.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/thani-oruvan.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -7695,7 +7695,7 @@ const seedMovies = [
     "title": "Roja",
     "slug": "roja",
     "overview": "A naive village girl fights international bureaucracy and terrorist cells in snowbound Kashmir to free her abducted cryptographer husband.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/roja.jpg",
     "backdrop": "",
     "releaseYear": 1992,
     "genres": [
@@ -7766,7 +7766,7 @@ const seedMovies = [
     "title": "Bombay",
     "slug": "bombay",
     "overview": "A Hindu journalist and Muslim woman elope to Bombay to raise twin sons, only to be caught in devastating city-wide communal violence.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/bombay.jpg",
     "backdrop": "",
     "releaseYear": 1995,
     "genres": [
@@ -7836,7 +7836,7 @@ const seedMovies = [
     "title": "Maharaja",
     "slug": "maharaja-2024",
     "overview": "A quiet barber files an outrageous police complaint demanding detectives retrieve his stolen dustbin Lakshmi, concealing a harrowing tragedy.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/maharaja-2024.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -7910,7 +7910,7 @@ const seedMovies = [
     "title": "Meiyazhagan",
     "slug": "meiyazhagan",
     "overview": "An anxious city-dwelling man returns to his ancestral village for a wedding and is accompanied overnight by an affectionate relative whose name he cannot recall.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/meiyazhagan.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -7982,7 +7982,7 @@ const seedMovies = [
     "title": "Amaran",
     "slug": "amaran-2024",
     "overview": "Major Mukund Varadarajan leads Indian Army counter-insurgency operations in Kashmir with exceptional tactical bravery and profound love for his wife Indu.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/amaran-2024.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -8054,7 +8054,7 @@ const seedMovies = [
     "title": "Baahubali: The Beginning",
     "slug": "baahubali-the-beginning",
     "overview": "An adventurous tribal youth Shiva scales a giant waterfall and uncovers his royal identity as the heir to the kingdom of Mahishmati.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/baahubali-the-beginning.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -8132,7 +8132,7 @@ const seedMovies = [
     "title": "Baahubali 2: The Conclusion",
     "slug": "baahubali-2-the-conclusion",
     "overview": "Amarendra Baahubali chooses dharma over the throne of Mahishmati as his tyrannical cousin Bhallaladeva conspires to destroy his family.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/baahubali-2-the-conclusion.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -8209,7 +8209,7 @@ const seedMovies = [
     "title": "RRR",
     "slug": "rrr-2022",
     "overview": "A fearless revolutionary Komaram Bheem and an undercover officer Alluri Sitarama Raju forge a legendary friendship fighting the British Raj.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/rrr-2022.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -8286,7 +8286,7 @@ const seedMovies = [
     "title": "Mayabazar",
     "slug": "mayabazar",
     "overview": "Ghatotkacha uses magical illusions to outsmart the Kauravas and unite lovers Abhimanyu and Sasirekha.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/mayabazar.jpg",
     "backdrop": "",
     "releaseYear": 1957,
     "genres": [
@@ -8358,7 +8358,7 @@ const seedMovies = [
     "title": "Sankarabharanam",
     "slug": "sankarabharanam",
     "overview": "A devout classical singer shields a dancer's illegitimate son from societal scorn, imparting his musical legacy with divine reverence.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/sankarabharanam.jpg",
     "backdrop": "",
     "releaseYear": 1980,
     "genres": [
@@ -8426,7 +8426,7 @@ const seedMovies = [
     "title": "Sagara Sangamam",
     "slug": "sagara-sangamam",
     "overview": "A gifted Kuchipudi dancer battles poverty, rejection, and alcoholism while training the daughter of his former benefactor.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/sagara-sangamam.svg",
     "backdrop": "",
     "releaseYear": 1983,
     "genres": [
@@ -8494,7 +8494,7 @@ const seedMovies = [
     "title": "Siva",
     "slug": "siva-1989",
     "overview": "A quiet college fresher stands up against campus thugs controlled by an organized crime syndicate, sparking an all-out city war.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/siva-1989.jpg",
     "backdrop": "",
     "releaseYear": 1989,
     "genres": [
@@ -8564,7 +8564,7 @@ const seedMovies = [
     "title": "Jersey",
     "slug": "jersey-2019",
     "overview": "A retired, struggling cricketer decides to return to professional sports in his late 30s to buy his son an Indian team jersey.",
-    "poster": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=500",
+    "poster": "/posters/jersey-2019.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -8634,7 +8634,7 @@ const seedMovies = [
     "title": "C/o Kancharapalem",
     "slug": "co-kancharapalem",
     "overview": "In a small neighborhood of Visakhapatnam, four unconventional love stories unfold across four distinct phases of a single life.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/co-kancharapalem.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -8702,7 +8702,7 @@ const seedMovies = [
     "title": "Mahanati",
     "slug": "mahanati",
     "overview": "Two young journalists in the 1980s piece together the meteoric rise and tragic decline of South Indian cinema's first female superstar Savitri.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/mahanati.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -8772,7 +8772,7 @@ const seedMovies = [
     "title": "Rangasthalam",
     "slug": "rangasthalam",
     "overview": "In the 1980s Godavari belt, a jovial hearing-impaired youth Chitti Babu protects his activist brother from a menacing feudal president.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/rangasthalam.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -8841,7 +8841,7 @@ const seedMovies = [
     "title": "Agent Sai Srinivasa Athreya",
     "slug": "agent-sai-srinivasa-athreya",
     "overview": "A small-town detective running an agency called FBI investigates an unidentified dead body on railway tracks, stumbling into a horrific racket.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/agent-sai-srinivasa-athreya.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -8911,7 +8911,7 @@ const seedMovies = [
     "title": "Brochevarevarura",
     "slug": "brochevarevarura",
     "overview": "Three clumsy intermediate backbenchers team up with a principal's rebellious daughter to stage a fake kidnapping that spirals out of control.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/brochevarevarura.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -8981,7 +8981,7 @@ const seedMovies = [
     "title": "Mathu Vadalara",
     "slug": "mathu-vadalara",
     "overview": "An underpaid delivery courier tries a small delivery scam to earn quick cash, but finds himself in an apartment with an unconscious elderly lady.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/mathu-vadalara.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -9050,7 +9050,7 @@ const seedMovies = [
     "title": "Sita Ramam",
     "slug": "sita-ramam",
     "overview": "Decades after a 1965 soldier's death, a rebellious Pakistani student must deliver an undelivered letter to Sita Mahalakshmi to inherit her grandfather's will.",
-    "poster": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500",
+    "poster": "/posters/sita-ramam.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -9126,7 +9126,7 @@ const seedMovies = [
     "title": "Hi Nanna",
     "slug": "hi-nanna",
     "overview": "A single father photographer raises his terminally ill 6-year-old daughter until a kind stranger enters their lives, unraveling a buried past.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/hi-nanna.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -9203,7 +9203,7 @@ const seedMovies = [
     "title": "Eega",
     "slug": "eega",
     "overview": "Reincarnated as a tiny fly, a lover torments his murderous rival while shielding his beloved from the villain's advances.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/eega.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -9276,7 +9276,7 @@ const seedMovies = [
     "title": "Pokiri",
     "slug": "pokiri",
     "overview": "A cold-blooded contract killer infiltrates rival mafia gangs in Hyderabad before dropping his bombshell true identity as an IPS officer.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/pokiri.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -9346,7 +9346,7 @@ const seedMovies = [
     "title": "Bommarillu",
     "slug": "bommarillu",
     "overview": "An over-controlled young man falls for a bubbly, carefree girl and asks her to stay with his strict family for a week to win their blessing.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/bommarillu.jpg",
     "backdrop": "",
     "releaseYear": 2006,
     "genres": [
@@ -9416,7 +9416,7 @@ const seedMovies = [
     "title": "Manam",
     "slug": "manam",
     "overview": "A couple dies in a tragic accident leaving an orphaned son, who decades later encounters his deceased parents reincarnated as young strangers.",
-    "poster": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500",
+    "poster": "/posters/manam.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -9485,7 +9485,7 @@ const seedMovies = [
     "title": "Manichitrathazhu",
     "slug": "manichitrathazhu",
     "overview": "When a young couple moves into an ancestral palace rumored to be haunted by the spirit of a wronged dancer, a psychiatrist is summoned to unravel the terrifying mystery.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/manichitrathazhu.jpg",
     "backdrop": "",
     "releaseYear": 1993,
     "genres": [
@@ -9557,7 +9557,7 @@ const seedMovies = [
     "title": "Kumbalangi Nights",
     "slug": "kumbalangi-nights",
     "overview": "Four brothers living in a dilapidated house in Kumbalangi share a fraught relationship, until romantic relationships and personal crises force them to support one another.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/kumbalangi-nights.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -9630,7 +9630,7 @@ const seedMovies = [
     "title": "Drishyam",
     "slug": "drishyam-malayalam",
     "overview": "A clever cable-TV operator goes to extraordinary lengths to shield his family from conviction after an accidental murder threatens their peaceful existence.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/drishyam-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -9702,7 +9702,7 @@ const seedMovies = [
     "title": "Premam",
     "slug": "premam",
     "overview": "George experiences romance, heartbreak, and emotional maturity across high school, college life with Malar teacher, and adulthood in his bakery.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/premam.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -9773,7 +9773,7 @@ const seedMovies = [
     "title": "Bangalore Days",
     "slug": "bangalore-days",
     "overview": "Three close cousins fulfill their childhood dream of relocating to Bangalore together, confronting romantic aspirations and personal hurdles.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/bangalore-days.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -9846,7 +9846,7 @@ const seedMovies = [
     "title": "Maheshinte Prathikaaram",
     "slug": "maheshinte-prathikaaram",
     "overview": "Humiliated in a marketplace brawl, a small-town photographer vows never to wear footwear again until he avenges his beating.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/maheshinte-prathikaaram.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -9916,7 +9916,7 @@ const seedMovies = [
     "title": "Manjummel Boys",
     "slug": "manjummel-boys",
     "overview": "A group of friends from Kochi travel to Kodaikanal for a holiday, where one of them falls into the bottomless Devil's Kitchen pit.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/manjummel-boys.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -9990,7 +9990,7 @@ const seedMovies = [
     "title": "Aavesham",
     "slug": "aavesham",
     "overview": "Three college engineering students looking for protection from senior bullies team up with a quirky local don whose eccentricity is unpredictable.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/aavesham.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -10061,7 +10061,7 @@ const seedMovies = [
     "title": "Bramayugam",
     "slug": "bramayugam",
     "overview": "A court singer fleeing slavery stumbles into a secluded, rotting mansion whose lord harbors ancient, demonic secrets.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/bramayugam.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -10132,7 +10132,7 @@ const seedMovies = [
     "title": "Premalu",
     "slug": "premalu",
     "overview": "Sachin's mundane attempts to move to the UK take an amusing turn when he meets and falls head-over-heels for Reenu at a wedding in Hyderabad.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/premalu.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -10203,7 +10203,7 @@ const seedMovies = [
     "title": "The Goat Life",
     "slug": "the-goat-life-aadujeevitham",
     "overview": "An Indian migrant worker arrives in Saudi Arabia seeking livelihood, only to be forced into brutal slave labor herding goats in the open Arabian desert.",
-    "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=500",
+    "poster": "/posters/the-goat-life-aadujeevitham.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -10276,7 +10276,7 @@ const seedMovies = [
     "title": "Sudani from Nigeria",
     "slug": "sudani-from-nigeria",
     "overview": "When a Nigerian football player gets injured playing sevens in Malappuram, his local manager and two elderly mothers welcome him into their home.",
-    "poster": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=500",
+    "poster": "/posters/sudani-from-nigeria.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -10345,7 +10345,7 @@ const seedMovies = [
     "title": "Android Kunjappan Version 5.25",
     "slug": "android-kunjappan",
     "overview": "A stubborn village widower initially scorns the AI robot his son leaves behind, but gradually develops an affectionate, parental bond with it.",
-    "poster": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=500",
+    "poster": "/posters/android-kunjappan.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -10414,7 +10414,7 @@ const seedMovies = [
     "title": "Lucifer",
     "slug": "lucifer-malayalam",
     "overview": "Following the demise of a charismatic political leader, corrupt forces vie for succession until a mysterious stepson steps forward to claim the mantle.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/lucifer-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -10485,7 +10485,7 @@ const seedMovies = [
     "title": "Minnal Murali",
     "slug": "minnal-murali",
     "overview": "A small-town tailor gains superhuman lightning speed and strength after being struck by a bolt of lightning, facing a villager endowed with the same power.",
-    "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
+    "poster": "/posters/minnal-murali.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -10558,7 +10558,7 @@ const seedMovies = [
     "title": "Sandesham",
     "slug": "sandesham",
     "overview": "An exasperated retired stationmaster watches helplessly as his two unemployed sons become fanatical leaders of opposing communist and democratic parties.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/sandesham.jpg",
     "backdrop": "",
     "releaseYear": 1991,
     "genres": [
@@ -10625,7 +10625,7 @@ const seedMovies = [
     "title": "Kilukkam",
     "slug": "kilukkam",
     "overview": "A broke tourist guide in Ooty agrees to look after an eccentric wealthy girl who has escaped a mental asylum, hoping to claim a fat reward.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/kilukkam.jpg",
     "backdrop": "",
     "releaseYear": 1991,
     "genres": [
@@ -10693,7 +10693,7 @@ const seedMovies = [
     "title": "Nadodikkattu",
     "slug": "nadodikkattu",
     "overview": "Two broke, unemployed graduates pay an agent to smuggle them onto a boat to Dubai, only to get dropped on the shores of Chennai instead.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/nadodikkattu.jpg",
     "backdrop": "",
     "releaseYear": 1987,
     "genres": [
@@ -10759,7 +10759,7 @@ const seedMovies = [
     "title": "Spadikam",
     "slug": "spadikam",
     "overview": "Thomas Chacko, scarred by his headmaster father's relentless cruelty, abandons academia to become the infamous ray-ban wearing gangster Aadu Thoma.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/spadikam.jpg",
     "backdrop": "",
     "releaseYear": 1995,
     "genres": [
@@ -10829,7 +10829,7 @@ const seedMovies = [
     "title": "Godfather",
     "slug": "godfather-malayalam",
     "overview": "Anjuvancherry Anjooran fiercely bans women from his household until his youngest son falls in love with the granddaughter of his bitterest enemy.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/godfather-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 1991,
     "genres": [
@@ -10901,7 +10901,7 @@ const seedMovies = [
     "title": "Chithram",
     "slug": "chithram",
     "overview": "A wealthy young woman hires a convicted prisoner to pose as her loving husband for a fortnight to console her dying father, falling in love as his execution date nears.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/chithram.jpg",
     "backdrop": "",
     "releaseYear": 1988,
     "genres": [
@@ -10969,7 +10969,7 @@ const seedMovies = [
     "title": "Oru Vadakkan Veeragatha",
     "slug": "oru-vadakkan-veeragatha",
     "overview": "A misunderstood Kalarippayattu warrior fights against betrayal, prejudice, and destiny in sixteenth-century feudal Malabar.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/oru-vadakkan-veeragatha.jpg",
     "backdrop": "",
     "releaseYear": 1989,
     "genres": [
@@ -11038,7 +11038,7 @@ const seedMovies = [
     "title": "Devasuram",
     "slug": "devasuram",
     "overview": "Mangalassery Neelakandan squanders his royal inheritance on debauchery and feudal vengeance until an insult to a classical dancer shatters his world.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/devasuram.jpg",
     "backdrop": "",
     "releaseYear": 1993,
     "genres": [
@@ -11105,7 +11105,7 @@ const seedMovies = [
     "title": "Joji",
     "slug": "joji",
     "overview": "An engineering dropout living under the tyrannical thumb of his plantation-owner father schemes to seize wealth when the patriarch suffers a stroke.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/joji.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -11176,7 +11176,7 @@ const seedMovies = [
     "title": "Virus",
     "slug": "virus-malayalam",
     "overview": "Medical officers, epidemiologists, and local administrators unite in an urgent race against time to trace patient zero and halt a lethal viral outbreak.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/virus-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -11248,7 +11248,7 @@ const seedMovies = [
     "title": "Thondimuthalum Driksakshiyum",
     "slug": "thondimuthalum-driksakshiyum",
     "overview": "An intercaste eloped couple aboard a bus discover the wife's gold nuptial chain has been stolen and swallowed whole by an experienced thief.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/thondimuthalum-driksakshiyum.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -11318,7 +11318,7 @@ const seedMovies = [
     "title": "Ustad Hotel",
     "slug": "ustad-hotel",
     "overview": "An aspiring Swiss-trained chef defies his father's business expectations and discovers his culinary calling working beside his grandfather in Calicut.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/ustad-hotel.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -11389,7 +11389,7 @@ const seedMovies = [
     "title": "Charlie",
     "slug": "charlie-malayalam",
     "overview": "A free-spirited runaway young woman moves into a rented room and becomes captivated by the unfinished sketchbook of its enigmatic previous tenant.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/charlie-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -11460,7 +11460,7 @@ const seedMovies = [
     "title": "Kireedam",
     "slug": "kireedam-malayalam",
     "overview": "Sethumadhavan intervenes to defend his constable father from a notorious goon, inadvertently acquiring an unwanted reputation as a violent criminal.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/kireedam-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 1989,
     "genres": [
@@ -11527,7 +11527,7 @@ const seedMovies = [
     "title": "In Harihar Nagar",
     "slug": "in-harihar-nagar",
     "overview": "Four unemployed bachelor friends competing to win the affection of their beautiful new neighbor inadvertently become entangled in a murder mystery.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/in-harihar-nagar.jpg",
     "backdrop": "",
     "releaseYear": 1990,
     "genres": [
@@ -11595,7 +11595,7 @@ const seedMovies = [
     "title": "Yavanika",
     "slug": "yavanika",
     "overview": "Inspector Jacob Eeraly investigates the sudden disappearance and suspected murder of an abusive tabla player in a touring theater troupe.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/yavanika.jpg",
     "backdrop": "",
     "releaseYear": 1982,
     "genres": [
@@ -11662,7 +11662,7 @@ const seedMovies = [
     "title": "Mathilukal",
     "slug": "mathilukal",
     "overview": "Jailed during the independence struggle, writer Basheer falls in love with the intoxicating voice of Narayani across a high prison wall.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/mathilukal.png",
     "backdrop": "",
     "releaseYear": 1990,
     "genres": [
@@ -11730,7 +11730,7 @@ const seedMovies = [
     "title": "Kaazhcha",
     "slug": "kaazhcha",
     "overview": "Madhavan welcomes a traumatized, lost Gujarati boy into his home, battling bureaucratic and legal hurdles to adopt him as his own son.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/kaazhcha.jpg",
     "backdrop": "",
     "releaseYear": 2004,
     "genres": [
@@ -11799,7 +11799,7 @@ const seedMovies = [
     "title": "Traffic",
     "slug": "traffic-malayalam",
     "overview": "A suspended traffic constable drives against impossible rush-hour odds across cities to transport a donor's heart to save a dying child.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/traffic-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -11869,7 +11869,7 @@ const seedMovies = [
     "title": "Guru",
     "slug": "guru-malayalam",
     "overview": "A vengeance-seeking youth enters an allegorical valley inhabited by people blind since birth, discovering wisdom and universal compassion.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/guru-malayalam.jpg",
     "backdrop": "",
     "releaseYear": 1997,
     "genres": [
@@ -11938,7 +11938,7 @@ const seedMovies = [
     "title": "Meesha Madhavan",
     "slug": "meesha-madhavan",
     "overview": "A cunning, good-hearted village burglar who twitches his mustache before committing thefts falls in love with the daughter of his corrupt moneylender.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/meesha-madhavan.jpg",
     "backdrop": "",
     "releaseYear": 2002,
     "genres": [
@@ -12005,7 +12005,7 @@ const seedMovies = [
     "title": "C.I.D. Moosa",
     "slug": "cid-moosa",
     "overview": "After failing the police exam, an eccentric young man starts his own private detective agency with the help of his loyal German Shepherd dog.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/cid-moosa.jpg",
     "backdrop": "",
     "releaseYear": 2003,
     "genres": [
@@ -12074,7 +12074,7 @@ const seedMovies = [
     "title": "Ayyappanum Koshiyum",
     "slug": "ayyappanum-koshiyum",
     "overview": "A seemingly routine alcohol check in Attappadi triggers a relentless, toxic battle of pride between an honest sub-inspector and a privileged ex-army officer.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/ayyappanum-koshiyum.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -12144,7 +12144,7 @@ const seedMovies = [
     "title": "Chotta Mumbai",
     "slug": "chotta-mumbai",
     "overview": "A reckless street gang in Kochi find themselves in comedic chaos when they try to repay a loan to a local mobster.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/chotta-mumbai.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -12211,7 +12211,7 @@ const seedMovies = [
     "title": "Thanmathra",
     "slug": "thanmathra",
     "overview": "An exemplary secretariat officer dreams of seeing his son clear the civil services, before early-onset Alzheimer's begins to erase his memories.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/thanmathra.jpg",
     "backdrop": "",
     "releaseYear": 2005,
     "genres": [
@@ -12278,7 +12278,7 @@ const seedMovies = [
     "title": "Pather Panchali",
     "slug": "pather-panchali",
     "overview": "A poor Brahmin family in rural Bengal endures poverty and grief through the innocent eyes of young siblings Apu and Durga.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/pather-panchali.jpg",
     "backdrop": "",
     "releaseYear": 1955,
     "genres": [
@@ -12347,7 +12347,7 @@ const seedMovies = [
     "title": "Aparajito",
     "slug": "aparajito",
     "overview": "Following his father's death in Varanasi, Apu wins an academic scholarship to college in Calcutta, leaving his grieving mother behind.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/aparajito.jpg",
     "backdrop": "",
     "releaseYear": 1956,
     "genres": [
@@ -12414,7 +12414,7 @@ const seedMovies = [
     "title": "Apur Sansar",
     "slug": "apur-sansar",
     "overview": "An aspiring young writer in Calcutta unexpectedly enters an arranged marriage, finding profound love before devastating tragedy strikes.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/apur-sansar.jpg",
     "backdrop": "",
     "releaseYear": 1959,
     "genres": [
@@ -12482,7 +12482,7 @@ const seedMovies = [
     "title": "Charulata",
     "slug": "charulata",
     "overview": "Neglected by her politically consumed newspaper-editor husband, a sensitive Bengali aristocrat woman forms a tender literary bond with her visiting brother-in-law.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/charulata.jpg",
     "backdrop": "",
     "releaseYear": 1964,
     "genres": [
@@ -12549,7 +12549,7 @@ const seedMovies = [
     "title": "Mahanagar",
     "slug": "mahanagar",
     "overview": "Pressured by rising living costs, a traditional Kolkata housewife takes up employment as a door-to-door saleswoman, challenging traditional patriarchal dynamics.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/mahanagar.jpg",
     "backdrop": "",
     "releaseYear": 1963,
     "genres": [
@@ -12616,7 +12616,7 @@ const seedMovies = [
     "title": "Jalsaghar",
     "slug": "jalsaghar",
     "overview": "An aristocratic Bengali zamindar recklessly exhausts his remaining family wealth staging lavish musical soirées in his decaying palace music room.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/jalsaghar.jpg",
     "backdrop": "",
     "releaseYear": 1958,
     "genres": [
@@ -12685,7 +12685,7 @@ const seedMovies = [
     "title": "Nayak",
     "slug": "nayak-bengali",
     "overview": "A celebrated cinema idol traveling to Delhi by train confesses his inner anxieties, compromises, and vulnerabilities to an outspoken female journalist.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/nayak-bengali.jpg",
     "backdrop": "",
     "releaseYear": 1966,
     "genres": [
@@ -12752,7 +12752,7 @@ const seedMovies = [
     "title": "Goopy Gyne Bagha Byne",
     "slug": "goopy-gyne-bagha-byne",
     "overview": "Two untalented musicians cast out from their villages encounter the King of Ghosts, who grants them three magical boons that alter the fate of rival kingdoms.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/goopy-gyne-bagha-byne.jpg",
     "backdrop": "",
     "releaseYear": 1969,
     "genres": [
@@ -12822,7 +12822,7 @@ const seedMovies = [
     "title": "Hirak Rajar Deshe",
     "slug": "hirak-rajar-deshe",
     "overview": "Goopy and Bagha are invited to the kingdom of the Diamond King, where a tyrannical monarch uses a brainwashing machine to silence dissent and education.",
-    "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
+    "poster": "/posters/hirak-rajar-deshe.jpg",
     "backdrop": "",
     "releaseYear": 1980,
     "genres": [
@@ -12893,7 +12893,7 @@ const seedMovies = [
     "title": "Sonar Kella",
     "slug": "sonar-kella",
     "overview": "Private investigator Feluda is hired to protect a young boy who recalls memories of a past life and hidden treasure inside a golden fort in Jaisalmer.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/sonar-kella.jpg",
     "backdrop": "",
     "releaseYear": 1974,
     "genres": [
@@ -12964,7 +12964,7 @@ const seedMovies = [
     "title": "Joi Baba Felunath",
     "slug": "joi-baba-felunath",
     "overview": "While vacationing in Varanasi, Feluda, Topshe, and Lalmohan Ganguly investigate the theft of a priceless golden Ganesha idol from a wealthy household.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/joi-baba-felunath.jpg",
     "backdrop": "",
     "releaseYear": 1979,
     "genres": [
@@ -13033,7 +13033,7 @@ const seedMovies = [
     "title": "Meghe Dhaka Tara",
     "slug": "meghe-dhaka-tara",
     "overview": "Neeta selflessly sacrifices her youth, love, and education to support her refugee family in Calcutta, meeting cruel neglect when tragedy consumes her.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/meghe-dhaka-tara.jpg",
     "backdrop": "",
     "releaseYear": 1960,
     "genres": [
@@ -13100,7 +13100,7 @@ const seedMovies = [
     "title": "Subarnarekha",
     "slug": "subarnarekha",
     "overview": "A refugee brother strives to shelter his little sister from the harsh realities of poverty, only to watch social cruelty push them towards destiny.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/subarnarekha.jpg",
     "backdrop": "",
     "releaseYear": 1965,
     "genres": [
@@ -13164,7 +13164,7 @@ const seedMovies = [
     "title": "Baishe Srabon",
     "slug": "baishe-srabon",
     "overview": "A suspended maverick cop and a young detective partner to hunt down a methodical serial killer murdering Kolkata citizens on auspicious literary dates.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/baishe-srabon.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -13234,7 +13234,7 @@ const seedMovies = [
     "title": "Belaseshe",
     "slug": "belaseshe",
     "overview": "After 49 years of marital life, an elderly publisher shocks his four adult children by announcing his decision to divorce his devoted wife.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/belaseshe.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -13304,7 +13304,7 @@ const seedMovies = [
     "title": "Praktan",
     "slug": "praktan",
     "overview": "Estranged former spouses cross paths aboard a long-distance overnight train from Mumbai to Howrah, dredging up bittersweet memories and unresolved regret.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/praktan.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -13369,7 +13369,7 @@ const seedMovies = [
     "title": "Chotushkone",
     "slug": "chotushkone",
     "overview": "Four renowned Bengali filmmakers travel together to an isolated retreat to collaborate on an anthology, unaware of an insidious conspiracy awaiting them.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/chotushkone.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -13435,7 +13435,7 @@ const seedMovies = [
     "title": "Bhooter Bhabishyat",
     "slug": "bhooter-bhabishyat",
     "overview": "A motley crew of diverse ghosts haunting an ancestral Kolkata mansion unite to defend their sanctuary from being demolished into a shopping mall.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/bhooter-bhabishyat.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -13504,7 +13504,7 @@ const seedMovies = [
     "title": "Jaatishwar",
     "slug": "jaatishwar",
     "overview": "A modern music student attempting to learn Bengali music meets a library assistant who claims to be the reincarnation of the 19th-century folk bard Antony Firingee.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/jaatishwar.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -13571,7 +13571,7 @@ const seedMovies = [
     "title": "Ballabhpurer Roopkotha",
     "slug": "ballabhpurer-roopkotha",
     "overview": "The debt-ridden last heir of a royal dynasty attempts to sell his decaying ancestral palace, while struggling to hide the resident friendly ghost from prospective buyers.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/ballabhpurer-roopkotha.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -13637,7 +13637,7 @@ const seedMovies = [
     "title": "Kony",
     "slug": "kony",
     "overview": "A stubborn veteran swim coach discovers an impoverished slum girl with natural aquatic talent and trains her against corrupt federation politics to national victory.",
-    "poster": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=500",
+    "poster": "/posters/kony.jpg",
     "backdrop": "",
     "releaseYear": 1984,
     "genres": [
@@ -13705,7 +13705,7 @@ const seedMovies = [
     "title": "Sharey Chuattar",
     "slug": "sharey-chuattar",
     "overview": "Chaos erupts in an all-bachelor Kolkata boarding house when a respectable family with an attractive young daughter temporarily moves in.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/sharey-chuattar.jpg",
     "backdrop": "",
     "releaseYear": 1953,
     "genres": [
@@ -13773,7 +13773,7 @@ const seedMovies = [
     "title": "Bhooter Raja Dilo Bor",
     "slug": "bhooter-raja-dilo-bor",
     "overview": "Goopy and Bagha discover musical harmony and invoke the benevolence of forest spirits to bring joy to an impoverished land.",
-    "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
+    "poster": "/posters/bhooter-raja-dilo-bor.svg",
     "backdrop": "",
     "releaseYear": 1969,
     "genres": [
@@ -13837,7 +13837,7 @@ const seedMovies = [
     "title": "Harano Sur",
     "slug": "harano-sur",
     "overview": "An amnesiac industrialist falls in love with the doctor nursing him in an asylum, but tragedy separates them when an accident restores his older memories.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/harano-sur.jpg",
     "backdrop": "",
     "releaseYear": 1957,
     "genres": [
@@ -13903,7 +13903,7 @@ const seedMovies = [
     "title": "Saptapadi",
     "slug": "saptapadi",
     "overview": "During World War II, a disillusioned military doctor unexpectedly encounters his lost college sweetheart serving as an alcoholic military nurse.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/saptapadi.jpg",
     "backdrop": "",
     "releaseYear": 1961,
     "genres": [
@@ -13970,7 +13970,7 @@ const seedMovies = [
     "title": "Besh Korechi Prem Korechi",
     "slug": "besh-korechi-prem-korechi",
     "overview": "A courageous youth rescues his sister's marriage and wins over a ferocious crime lord's fiery sister in a series of comedic confrontations.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/besh-korechi-prem-korechi.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -14037,7 +14037,7 @@ const seedMovies = [
     "title": "Chhadmabeshi",
     "slug": "chhadmabeshi",
     "overview": "A newlywed professor poses as an eccentric family chauffeur to play a friendly practical joke on his stern brother-in-law.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/chhadmabeshi.jpg",
     "backdrop": "",
     "releaseYear": 1971,
     "genres": [
@@ -14103,7 +14103,7 @@ const seedMovies = [
     "title": "Bhooter Raja Dilo Bor 2",
     "slug": "gupi-bagha-phire-elo",
     "overview": "Bored by courtly duties as princes, aged Goopy and Bagha seek one final thrilling adventure through the enchanted kingdom of Anandapur.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/gupi-bagha-phire-elo.svg",
     "backdrop": "",
     "releaseYear": 1991,
     "genres": [
@@ -14168,7 +14168,7 @@ const seedMovies = [
     "title": "Goynar Baksho",
     "slug": "goynar-baksho",
     "overview": "The foul-mouthed ghost of an eccentric matriarch watches over her wedding jewel box, commanding her quiet niece-in-law to guard the fortune.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/goynar-baksho.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -14234,7 +14234,7 @@ const seedMovies = [
     "title": "Byomkesh Bakshi",
     "slug": "byomkesh-bakshi-satyanweshi",
     "overview": "Truth-seeker Byomkesh Bakshi and his writer companion Ajit investigate an eerie case of medical extortion and poisoned quills.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/byomkesh-bakshi-satyanweshi.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -14302,7 +14302,7 @@ const seedMovies = [
     "title": "Elar Char Adhyay",
     "slug": "elar-char-adhyay",
     "overview": "A passionate young woman dedicated to armed national rebellion finds her personal love clashing with revolutionary obligations.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/elar-char-adhyay.png",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -14368,7 +14368,7 @@ const seedMovies = [
     "title": "Antaheen",
     "slug": "antaheen",
     "overview": "An honest IPS officer and a promising young journalist fall deeply in love through anonymous online chatting, unaware of their real identities.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/antaheen.jpg",
     "backdrop": "",
     "releaseYear": 2009,
     "genres": [
@@ -14434,7 +14434,7 @@ const seedMovies = [
     "title": "Abohoman",
     "slug": "abohoman",
     "overview": "A celebrated film director becomes deeply fascinated by a young newcomer who bears an uncanny resemblance to his estranged wife's younger self.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/abohoman.jpg",
     "backdrop": "",
     "releaseYear": 2010,
     "genres": [
@@ -14500,7 +14500,7 @@ const seedMovies = [
     "title": "Hemlock Society",
     "slug": "hemlock-society",
     "overview": "A depressed young woman contemplating suicide enrolls in a mysterious workshop that teaches unorthodox survival instincts and restores joy.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/hemlock-society.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -14568,7 +14568,7 @@ const seedMovies = [
     "title": "Autograph",
     "slug": "autograph-bengali",
     "overview": "A rookie filmmaker convinces an aging Bengali cinema icon to star in his remake of a classic film, putting his relationship and morals to the test.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/autograph-bengali.jpg",
     "backdrop": "",
     "releaseYear": 2010,
     "genres": [
@@ -14633,7 +14633,7 @@ const seedMovies = [
     "title": "Sairat",
     "slug": "sairat",
     "overview": "A fiercely spirited upper-caste politician's daughter and an impoverished lower-caste cricket captain elope to Hyderabad, confronting devastating social realities.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/sairat.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -14704,7 +14704,7 @@ const seedMovies = [
     "title": "Natrang",
     "slug": "natrang",
     "overview": "Guna, a passionate rural laborer, loses his job and starts a folk theatre troupe, making an agonizing personal sacrifice by performing a traditionally effeminate role.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/natrang.jpg",
     "backdrop": "",
     "releaseYear": 2010,
     "genres": [
@@ -14772,7 +14772,7 @@ const seedMovies = [
     "title": "Court",
     "slug": "court-marathi",
     "overview": "An aging Dalit activist folk singer is absurdly charged with abetting a sewage worker's suicide through his allegedly inflammatory protest songs.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/court-marathi.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -14843,7 +14843,7 @@ const seedMovies = [
     "title": "Killa",
     "slug": "killa",
     "overview": "Following his father's death, an eleven-year-old boy relocates to a picturesque Konkan coastal town with his mother, learning resilience among new schoolmates.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/killa.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -14912,7 +14912,7 @@ const seedMovies = [
     "title": "Harishchandrachi Factory",
     "slug": "harishchandrachi-factory",
     "overview": "Dadasaheb Phalke overcomes utter financial bankruptcy and ridicule to pioneer the first Indian motion picture, Raja Harishchandra, in 1913.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/harishchandrachi-factory.jpg",
     "backdrop": "",
     "releaseYear": 2009,
     "genres": [
@@ -14981,7 +14981,7 @@ const seedMovies = [
     "title": "Shwaas",
     "slug": "shwaas",
     "overview": "A devoted grandfather brings his eight-year-old grandson from a village to Mumbai for eye surgery, taking him to see the wonders of the world before darkness falls.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/shwaas.jpg",
     "backdrop": "",
     "releaseYear": 2004,
     "genres": [
@@ -15051,7 +15051,7 @@ const seedMovies = [
     "title": "Katyar Kaljat Ghusali",
     "slug": "katyar-kaljat-ghusali",
     "overview": "A proud, fiercely ambitious classical singer challenges an established royal maestro to a musical duel where the winner receives the title of royal singer.",
-    "poster": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "poster": "/posters/katyar-kaljat-ghusali.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -15120,7 +15120,7 @@ const seedMovies = [
     "title": "Natsamrat",
     "slug": "natsamrat",
     "overview": "A revered retired stage actor divides his wealth among his children, only to suffer humiliating mistreatment and abandonment in old age.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/natsamrat.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -15189,7 +15189,7 @@ const seedMovies = [
     "title": "Fandry",
     "slug": "fandry",
     "overview": "A young Dalit teenager desperately searches for the mythical black sparrow believed to arouse love, while facing the crushing indignity of village caste prejudice.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/fandry.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -15256,7 +15256,7 @@ const seedMovies = [
     "title": "Ventilator",
     "slug": "ventilator-marathi",
     "overview": "When an elderly family patriarch slips into a coma days before Ganesh Chaturthi, diverse family members gather in a hospital with wildly conflicting motives.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/ventilator-marathi.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -15326,7 +15326,7 @@ const seedMovies = [
     "title": "Elizabeth Ekadashi",
     "slug": "elizabeth-ekadashi",
     "overview": "A resourceful young boy and his sister scheme clever micro-businesses during the pilgrimage festival to save their beloved ancestral bicycle from moneylenders.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/elizabeth-ekadashi.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -15393,7 +15393,7 @@ const seedMovies = [
     "title": "Dombivali Fast",
     "slug": "dombivali-fast",
     "overview": "A mild-mannered, law-abiding middle-class Mumbai commuter snaps under daily civic decay and embarks on a violent one-man crusade against corruption.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/dombivali-fast.jpg",
     "backdrop": "",
     "releaseYear": 2005,
     "genres": [
@@ -15461,7 +15461,7 @@ const seedMovies = [
     "title": "Ashi Hi Banwa Banwi",
     "slug": "ashi-hi-banwa-banwi",
     "overview": "Four unemployed bachelors in Pune, desperate to find accommodation with a strict landlady who only rents to married couples, disguise two friends as their wives.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/ashi-hi-banwa-banwi.jpg",
     "backdrop": "",
     "releaseYear": 1988,
     "genres": [
@@ -15528,7 +15528,7 @@ const seedMovies = [
     "title": "Baipan Bhaari Deva",
     "slug": "baipan-bhaari-deva",
     "overview": "Six sisters grappling with individual marital struggles, financial strain, and past resentments unite to compete in a prestigious traditional dance tournament.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/baipan-bhaari-deva.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -15598,7 +15598,7 @@ const seedMovies = [
     "title": "Jhimma",
     "slug": "jhimma",
     "overview": "Seven Maharashtrian women of varying ages and backgrounds travel to London on a guided vacation, discovering freedom, self-love, and sisterhood.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/jhimma.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -15667,7 +15667,7 @@ const seedMovies = [
     "title": "Ved",
     "slug": "ved-marathi",
     "overview": "An ex-cricketer turned alcoholic wallows in memories of his lost first love, blind to the quiet devotion of his devoted wife Shravani.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/ved-marathi.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -15735,7 +15735,7 @@ const seedMovies = [
     "title": "Timepass",
     "slug": "timepass-marathi",
     "overview": "Dagdu, an auto-rickshaw driver's mischievous son, initially flirts with studious Prajakta as 'timepass', but soon falls deeply in earnest love with her.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/timepass-marathi.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -15800,7 +15800,7 @@ const seedMovies = [
     "title": "Duniyadari",
     "slug": "duniyadari",
     "overview": "Shreyas arrives in Pune college with emotional scars from his broken home, forming brotherhood with collegiate don DSP and falling in love with Shirin.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/duniyadari.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -15868,7 +15868,7 @@ const seedMovies = [
     "title": "Balgandharva",
     "slug": "balgandharva",
     "overview": "The magnificent artistic life, majestic rise, and tragic financial decline of Narayan Shripad Rajhans, known to millions as Balgandharva.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/balgandharva.png",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -15935,7 +15935,7 @@ const seedMovies = [
     "title": "Pachhadlela",
     "slug": "pachhadlela",
     "overview": "Three newly posted bank employees are forced to reside in an infamous haunted village mansion, where spirits inhabit their bodies with hilarious results.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/pachhadlela.jpg",
     "backdrop": "",
     "releaseYear": 2004,
     "genres": [
@@ -16001,7 +16001,7 @@ const seedMovies = [
     "title": "Kaksparsh",
     "slug": "kaksparsh",
     "overview": "A stubborn Chitpavan Brahmin patriarch takes a secret vow to shield his widowed young sister-in-law from the harsh indignities of orthodox tonsure.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/kaksparsh.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -16068,7 +16068,7 @@ const seedMovies = [
     "title": "Muramba",
     "slug": "muramba",
     "overview": "When a long-term three-year romance ends abruptly, the boy's quirky, understanding parents step in over coffee to understand what went wrong.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/muramba.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -16136,7 +16136,7 @@ const seedMovies = [
     "title": "Deool",
     "slug": "deool",
     "overview": "A simple village cowherd claims to have seen Lord Dattatreya appear in a tree, triggering commercial exploitation by local politicians and builders.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/deool.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -16203,7 +16203,7 @@ const seedMovies = [
     "title": "Valu",
     "slug": "valu-the-wild-bull",
     "overview": "An eccentric forest officer is dispatched to a remote village to capture a notorious holy bull that is wreaking havoc on farms and villagers' sanity.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/valu-the-wild-bull.jpg",
     "backdrop": "",
     "releaseYear": 2008,
     "genres": [
@@ -16269,7 +16269,7 @@ const seedMovies = [
     "title": "Aani... Dr. Kashinath Ghanekar",
     "slug": "aani-dr-kashinath-ghanekar",
     "overview": "The enthralling story of a practicing dentist who defied family expectations to become the most electrifying stage superstar in Maharashtra history.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/aani-dr-kashinath-ghanekar.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -16335,7 +16335,7 @@ const seedMovies = [
     "title": "Carry On Jatta",
     "slug": "carry-on-jatta",
     "overview": "To marry the girl of his dreams who insists on wedding an orphan, a wealthy youth lies that he has no family, weaving an endless web of hilarious deceits.",
-    "poster": "/posters/carry-on.jpg",
+    "poster": "/posters/carry-on-jatta.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -16405,7 +16405,7 @@ const seedMovies = [
     "title": "Carry On Jatta 2",
     "slug": "carry-on-jatta-2",
     "overview": "Jass dreams of immigrating to Canada and deceives an NRI girl into believing he is an orphan, leading to madcap household misunderstandings.",
-    "poster": "/posters/carry-on.jpg",
+    "poster": "/posters/carry-on-jatta-2.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -16472,7 +16472,7 @@ const seedMovies = [
     "title": "Carry On Jatta 3",
     "slug": "carry-on-jatta-3",
     "overview": "Advocate Dhillon's son falls in love with a girl whose father is Dhillon's fiercest courtroom rival, initiating a cascade of farcical domestic lies.",
-    "poster": "/posters/carry-on.jpg",
+    "poster": "/posters/carry-on-jatta-3.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -16539,7 +16539,7 @@ const seedMovies = [
     "title": "Jatt & Juliet",
     "slug": "jatt-and-juliet",
     "overview": "Two quarrelsome young Punjabis traveling to Canada with completely different life ambitions find their mutual rivalry blooming into unexpected romance.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/jatt-and-juliet.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -16608,7 +16608,7 @@ const seedMovies = [
     "title": "Jatt & Juliet 2",
     "slug": "jatt-and-juliet-2",
     "overview": "A rustic Punjab police constable is dispatched to Vancouver to persuade his deputy commissioner's rebellious daughter to return to India.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/jatt-and-juliet-2.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -16674,7 +16674,7 @@ const seedMovies = [
     "title": "Punjab 1984",
     "slug": "punjab-1984",
     "overview": "During the dark era of the 1984 insurgency in Punjab, a loving mother refuses to believe her missing son is dead and searches police posts tirelessly.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/punjab-1984.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -16743,7 +16743,7 @@ const seedMovies = [
     "title": "Qismat",
     "slug": "qismat",
     "overview": "A slacker student in Chandigarh fakes romance with a heartbroken girl to make her ex-lover jealous, only to fall genuinely and tragically in love.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/qismat.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -16812,7 +16812,7 @@ const seedMovies = [
     "title": "Angrej",
     "slug": "angrej",
     "overview": "In 1945 colonial rural Punjab, a shy, thoughtful young man nicknamed Angrej endures comic trials to express his devotion to his true love.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/angrej.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -16880,7 +16880,7 @@ const seedMovies = [
     "title": "Ardaas",
     "slug": "ardaas-punjabi",
     "overview": "A newly appointed schoolteacher transforms the mindset of a demoralized Malwa village by instilling moral dignity, empathy, and collective resolve.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/ardaas-punjabi.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -16950,7 +16950,7 @@ const seedMovies = [
     "title": "Rabb Da Radio",
     "slug": "rabb-da-radio",
     "overview": "A kind-hearted, radio-loving village young man heals deep-seated animosities and bitter pride between his family and his beloved's orthodox kin.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/rabb-da-radio.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -17017,7 +17017,7 @@ const seedMovies = [
     "title": "Chal Mera Putt",
     "slug": "chal-mera-putt",
     "overview": "Six undocumented Punjabi immigrants from East and West Punjab share a cramped apartment in Birmingham, fighting poverty with humor and solidarity.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/chal-mera-putt.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -17087,7 +17087,7 @@ const seedMovies = [
     "title": "Nikka Zaildar",
     "slug": "nikka-zaildar",
     "overview": "A carefree university student enlists an eccentric village matchmaker to fix his wedding with his crush, triggering mistaken family engagements.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/nikka-zaildar.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -17153,7 +17153,7 @@ const seedMovies = [
     "title": "Bambukat",
     "slug": "bambukat",
     "overview": "Chaddi dreams of impressing his in-laws who dote on his motorbike-owning brother-in-law, setting out to fabricate his own motorized vehicle.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/bambukat.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -17220,7 +17220,7 @@ const seedMovies = [
     "title": "Sufna",
     "slug": "sufna",
     "overview": "Jeet falls in love with Teg, an impoverished cotton-picker girl living with her strict uncle, and finds motivation to fulfill all her silent dreams.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/sufna.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -17287,7 +17287,7 @@ const seedMovies = [
     "title": "Shadaa",
     "slug": "shadaa",
     "overview": "Pressured by his frantic family to marry, an eccentric bachelor photographer proudly embraces bachelorhood until he falls for a strong-willed wedding planner.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/shadaa.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -17353,7 +17353,7 @@ const seedMovies = [
     "title": "Warning",
     "slug": "warning-punjabi",
     "overview": "Pamma, a cold and ruthless criminal, unleashes carnage across rural Punjab while being pursued by vicious rival underworld kingpins.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/warning-punjabi.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -17420,7 +17420,7 @@ const seedMovies = [
     "title": "Mar Gaye Oye Loko",
     "slug": "mar-gaye-oye-loko",
     "overview": "A quiet man fatally shot on his wedding day reaches heaven, where Yamraj admits an administrative error and returns his spirit inside a ruthless mobster.",
-    "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
+    "poster": "/posters/mar-gaye-oye-loko.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -17486,7 +17486,7 @@ const seedMovies = [
     "title": "Honsla Rakh",
     "slug": "honsla-rakh",
     "overview": "A single father raising his son independently in Vancouver finds romance anew, right when his ambitious ex-wife reappears after seven years.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/honsla-rakh.jpg",
     "backdrop": "",
     "releaseYear": 2021,
     "genres": [
@@ -17556,7 +17556,7 @@ const seedMovies = [
     "title": "Gaddar: The First Patriotic Movie",
     "slug": "gaddar-punjabi-2015",
     "overview": "An elite undercover intelligence operative infiltrates an international criminal syndicate that threatens national sovereignty.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/gaddar-punjabi-2015.svg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -17622,7 +17622,7 @@ const seedMovies = [
     "title": "Dakuaan Da Munda",
     "slug": "dakuaan-da-munda",
     "overview": "Based on the inspirational true autobiography of a promising athlete who spiraled into deadly drug dependency and violent crime before reclaiming his life.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/dakuaan-da-munda.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -17689,7 +17689,7 @@ const seedMovies = [
     "title": "Hellaro",
     "slug": "hellaro",
     "overview": "In 1975 drought-hit Kutch, suppressed village women fetching water encounter a lost dhol drummer, finding voice, rebellion, and joy through forbidden dance.",
-    "poster": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=500",
+    "poster": "/posters/hellaro.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -17758,7 +17758,7 @@ const seedMovies = [
     "title": "Chello Divas",
     "slug": "chello-divas",
     "overview": "Eight college friends navigate love, friendship, exams, and mischief during their memorable final year of college in Ahmedabad.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/chello-divas.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -17828,7 +17828,7 @@ const seedMovies = [
     "title": "Chaal Jeevi Laiye!",
     "slug": "chaal-jeevi-laiye",
     "overview": "A father diagnosed with terminal illness convinces his obsessed workaholic son to accompany him on a spontaneous journey to Uttarakhand.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/chaal-jeevi-laiye.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -17900,7 +17900,7 @@ const seedMovies = [
     "title": "Wrong Side Raju",
     "slug": "wrong-side-raju",
     "overview": "A charismatic Ahmedabad driver who bootlegs liquor on the side finds himself framed as the scapegoat in an affluent industrialist's hit-and-run case.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/wrong-side-raju.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -17967,7 +17967,7 @@ const seedMovies = [
     "title": "Bey Yaar",
     "slug": "bey-yaar",
     "overview": "Two childhood friends in Ahmedabad mistakenly sell a revered mentor's antique painting to a deceitful gallery owner, devising an audacious art con to retrieve it.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/bey-yaar.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -18035,7 +18035,7 @@ const seedMovies = [
     "title": "Kevi Rite Jaish",
     "slug": "kevi-rite-jaish",
     "overview": "A young Patel boy will stop at nothing to acquire a US visa to fulfill his father's lifelong ambition, confronting quirky visa agents and cons.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/kevi-rite-jaish.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -18102,7 +18102,7 @@ const seedMovies = [
     "title": "Reva",
     "slug": "reva-gujarati",
     "overview": "An NRI returning to India to sell off his ancestral ashram near the Narmada River undergoes a life-altering spiritual and cultural awakening.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/reva-gujarati.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -18172,7 +18172,7 @@ const seedMovies = [
     "title": "Fakt Mahilao Maate",
     "slug": "fakt-mahilao-maate",
     "overview": "Weary of constant domestic demands from the women in his household, Chintan prays at a shrine and wakes up with the psychic ability to read women's minds.",
-    "poster": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=500",
+    "poster": "/posters/fakt-mahilao-maate.svg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -18241,7 +18241,7 @@ const seedMovies = [
     "title": "3 Ekka",
     "slug": "3-ekka-gujarati",
     "overview": "Struggling under heavy personal debts, three lifelong friends come up with an outlandish scheme to host an elite poker parlor in a middle-class home.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/3-ekka-gujarati.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -18307,7 +18307,7 @@ const seedMovies = [
     "title": "Golkeri",
     "slug": "golkeri",
     "overview": "When Sahil and Harshita call off their two-year relationship overnight, Sahil's parents step in to bridge misunderstandings over tea and traditional mango pickle.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/golkeri.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -18374,7 +18374,7 @@ const seedMovies = [
     "title": "Gujjubhai the Great",
     "slug": "gujjubhai-the-great",
     "overview": "A henpecked, jovial patriarch schemes alongside his dim-witted domestic helper Bakul to foil his daughter's scheming swindler boyfriend.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/gujjubhai-the-great.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -18441,7 +18441,7 @@ const seedMovies = [
     "title": "Kasoombo",
     "slug": "kasoombo",
     "overview": "Dadu Barot and 51 brave warriors mount a legendary, defiant stand to protect the sacred temples of Palitana from Alauddin Khilji's advancing forces.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/kasoombo.jpg",
     "backdrop": "",
     "releaseYear": 2024,
     "genres": [
@@ -18510,7 +18510,7 @@ const seedMovies = [
     "title": "DAMaN",
     "slug": "daman-odia",
     "overview": "Dr. Siddharth Mohanty, fresh out of medical college, is posted to a remote, naxal-affected tribal village in Malkangiri, launching an inspiring malaria eradication drive.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/daman-odia.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -18577,7 +18577,7 @@ const seedMovies = [
     "title": "Sala Budha",
     "slug": "sala-budha",
     "overview": "An elderly, kind-hearted Sambalpuri village sarpanch uses his remaining family granary to feed starving villagers during an unyielding dry spell.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/sala-budha.jpg",
     "backdrop": "",
     "releaseYear": 2013,
     "genres": [
@@ -18644,7 +18644,7 @@ const seedMovies = [
     "title": "Maya Miriga",
     "slug": "maya-miriga",
     "overview": "A respected headmaster in a sleepy Odisha town watches with quiet sorrow as each of his educated sons drifts away to modern urban life.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/maya-miriga.jpg",
     "backdrop": "",
     "releaseYear": 1984,
     "genres": [
@@ -18712,7 +18712,7 @@ const seedMovies = [
     "title": "Shesha Shrabana",
     "slug": "shesha-shrabana",
     "overview": "A poor, honorable boatman rescues a young orphan girl from a river flood and raises her with purity, sheltering her against village gossip.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/shesha-shrabana.jpg",
     "backdrop": "",
     "releaseYear": 1976,
     "genres": [
@@ -18778,7 +18778,7 @@ const seedMovies = [
     "title": "Sita Bibaha",
     "slug": "sita-bibaha",
     "overview": "The divine story of Prince Rama stringing the celestial bow of Shiva at King Janaka's swayamvar to wed princess Sita.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/sita-bibaha.svg",
     "backdrop": "",
     "releaseYear": 1936,
     "genres": [
@@ -18842,7 +18842,7 @@ const seedMovies = [
     "title": "Hello Arsi",
     "slug": "hello-arsi",
     "overview": "Two strangers sharing an unexpected highway car ride across industrial Odisha engage in deeply intimate, honest banter that strips away societal pretenses.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/hello-arsi.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -18906,7 +18906,7 @@ const seedMovies = [
     "title": "Pratikshya",
     "slug": "pratikshya",
     "overview": "Sanjay, struggling to crack government recruitment exams, grapples with guilt as his terminally ill father urges him to accept his government post upon death.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/pratikshya.jpg",
     "backdrop": "",
     "releaseYear": 2022,
     "genres": [
@@ -18975,7 +18975,7 @@ const seedMovies = [
     "title": "Dhauli Express",
     "slug": "dhauli-express",
     "overview": "Dhauli dreams of becoming a renowned singer, but financial desperation pulls him into the web of local extortionists before redemption arrives.",
-    "poster": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "poster": "/posters/dhauli-express.jpg",
     "backdrop": "",
     "releaseYear": 2007,
     "genres": [
@@ -19042,7 +19042,7 @@ const seedMovies = [
     "title": "Village Rockstars",
     "slug": "village-rockstars",
     "overview": "Ten-year-old Dhunu, living in a flood-prone village in Assam, fashions a styrofoam guitar and saves spare coins to purchase a genuine electric instrument.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/village-rockstars.jpg",
     "backdrop": "",
     "releaseYear": 2017,
     "genres": [
@@ -19111,7 +19111,7 @@ const seedMovies = [
     "title": "Bulbul Can Sing",
     "slug": "bulbul-can-sing",
     "overview": "A teenage schoolgirl with a gifted singing voice explores love with a classmate, until moral policing tests her friendship and identity.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/bulbul-can-sing.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -19178,7 +19178,7 @@ const seedMovies = [
     "title": "Halodhia Choraye Baodhan Khai",
     "slug": "halodhia-choraye-baodhan-khai",
     "overview": "An honest, impoverished farmer battles relentless bureaucratic corruption and deceitful moneylenders to salvage his ancestral paddy field.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/halodhia-choraye-baodhan-khai.jpg",
     "backdrop": "",
     "releaseYear": 1987,
     "genres": [
@@ -19246,7 +19246,7 @@ const seedMovies = [
     "title": "Aamis",
     "slug": "aamis-ravning",
     "overview": "A married pediatrician and a younger Ph.D. researcher bond over exotic meats, descending into an intoxicating obsession with forbidden flesh.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/aamis-ravning.jpg",
     "backdrop": "",
     "releaseYear": 2019,
     "genres": [
@@ -19314,7 +19314,7 @@ const seedMovies = [
     "title": "Dr. Bezbarua 2",
     "slug": "dr-bezbarua-2",
     "overview": "A prominent doctor finds himself entrapped in an international organ trafficking ring and a string of mysterious clinical assassinations.",
-    "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500",
+    "poster": "/posters/dr-bezbarua-2.jpg",
     "backdrop": "",
     "releaseYear": 2023,
     "genres": [
@@ -19381,7 +19381,7 @@ const seedMovies = [
     "title": "Joymoti",
     "slug": "joymoti-1935",
     "overview": "Princess Joymoti stoically endures agonizing royal torture rather than betray the secret hideout of her husband Prince Gadapani.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/joymoti-1935.jpg",
     "backdrop": "",
     "releaseYear": 1935,
     "genres": [
@@ -19446,7 +19446,7 @@ const seedMovies = [
     "title": "Kothanodi",
     "slug": "kothanodi",
     "overview": "Four eerie folk stories intertwine as a mother gives birth to an outenga vegetable, while an abusive stepmother plots murder in rural Assam.",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500",
+    "poster": "/posters/kothanodi.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -19513,7 +19513,7 @@ const seedMovies = [
     "title": "Anuradha",
     "slug": "anuradha-assamese",
     "overview": "Anuradha challenges orthodox social expectations and personal betrayal to rebuild her identity and raise her child independently.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/anuradha-assamese.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -19578,7 +19578,7 @@ const seedMovies = [
     "title": "Umrao Jaan",
     "slug": "umrao-jaan-1981",
     "overview": "Kidnapped as a young girl and sold into a Lucknow kotha, Amiran blossoms into the sublime poetess Umrao Jaan, facing tragic romantic heartbreak.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/umrao-jaan-1981.jpg",
     "backdrop": "",
     "releaseYear": 1981,
     "genres": [
@@ -19650,7 +19650,7 @@ const seedMovies = [
     "title": "Mirza Ghalib",
     "slug": "mirza-ghalib-1954",
     "overview": "The tumultuous, poetic life of 19th-century Delhi's greatest Urdu and Persian poet Mirza Asadullah Khan Ghalib and his muse Chaudhvin.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/mirza-ghalib-1954.jpg",
     "backdrop": "",
     "releaseYear": 1954,
     "genres": [
@@ -19720,7 +19720,7 @@ const seedMovies = [
     "title": "Garm Hava",
     "slug": "garm-hava",
     "overview": "In post-1947 Agra, shoe manufacturer Salim Mirza faces communal suspicion and economic ruin, stubbornly refusing to abandon his motherland.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/garm-hava.jpg",
     "backdrop": "",
     "releaseYear": 1974,
     "genres": [
@@ -19790,7 +19790,7 @@ const seedMovies = [
     "title": "Bazaar",
     "slug": "bazaar-1982",
     "overview": "An impoverished Hyderabadi family sells their young daughter to an affluent Gulf expatriate, shattering her pure love with an idealistic youth.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/bazaar-1982.jpg",
     "backdrop": "",
     "releaseYear": 1982,
     "genres": [
@@ -19857,7 +19857,7 @@ const seedMovies = [
     "title": "Shatranj Ke Khilari",
     "slug": "shatranj-ke-khilari",
     "overview": "In 1856 Lucknow, two noblemen remain hopelessly engrossed in games of chess while the British East India Company quietly dethrones Nawab Wajid Ali Shah.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/shatranj-ke-khilari.jpg",
     "backdrop": "",
     "releaseYear": 1977,
     "genres": [
@@ -19928,7 +19928,7 @@ const seedMovies = [
     "title": "Manto",
     "slug": "manto-2018",
     "overview": "Saadat Hasan Manto faces relentless obscenity charges in court for his piercing, unapologetic short stories capturing human depravity during Partition.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/manto-2018.jpg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -19998,7 +19998,7 @@ const seedMovies = [
     "title": "Junoon",
     "slug": "junoon-1978",
     "overview": "During the 1857 Rebellion, an obsessed Pathan chieftain gives asylum to a British family, falling passionately in love with their young daughter.",
-    "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+    "poster": "/posters/junoon-1978.jpg",
     "backdrop": "",
     "releaseYear": 1978,
     "genres": [
@@ -20068,7 +20068,7 @@ const seedMovies = [
     "title": "Nachom-ia Kumpasar",
     "slug": "nachom-ia-kumpasar",
     "overview": "The passionate, stormy twenty-year musical relationship between a visionary Goan trumpet composer and his prodigiously gifted lead singer.",
-    "poster": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "poster": "/posters/nachom-ia-kumpasar.png",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -20136,7 +20136,7 @@ const seedMovies = [
     "title": "O Maria",
     "slug": "o-maria",
     "overview": "Maria fiercely resists selling her beachfront property to high-profile real estate tycoons, educating local youth on the value of their soil.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/o-maria.jpg",
     "backdrop": "",
     "releaseYear": 2010,
     "genres": [
@@ -20205,7 +20205,7 @@ const seedMovies = [
     "title": "Nirmon",
     "slug": "nirmon-1966",
     "overview": "Presumed drowned at sea during a storm, a Goan sailor returns home years later, choosing silence so as not to shatter his wife's new family.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/nirmon-1966.jpg",
     "backdrop": "",
     "releaseYear": 1966,
     "genres": [
@@ -20270,7 +20270,7 @@ const seedMovies = [
     "title": "Amchem Noxib",
     "slug": "amchem-noxib",
     "overview": "A cheerful musical romantic comedy of mistaken identities and eccentric village suitors competing for the hand of a radiant Goan girl.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/amchem-noxib.jpg",
     "backdrop": "",
     "releaseYear": 1963,
     "genres": [
@@ -20335,7 +20335,7 @@ const seedMovies = [
     "title": "Adi Shankaracharya",
     "slug": "adi-shankaracharya",
     "overview": "The profound life and Advaita Vedanta philosophical disputations of the 8th-century philosopher Adi Shankara across the breadth of the subcontinent.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/adi-shankaracharya.jpg",
     "backdrop": "",
     "releaseYear": 1983,
     "genres": [
@@ -20404,7 +20404,7 @@ const seedMovies = [
     "title": "Bhagavad Gita",
     "slug": "bhagavad-gita-1993",
     "overview": "On the battlefield of Kurukshetra, Lord Krishna discourses on duty, righteous action, karma, and liberation to the despondent warrior Arjuna.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/bhagavad-gita-1993.svg",
     "backdrop": "",
     "releaseYear": 1993,
     "genres": [
@@ -20471,7 +20471,7 @@ const seedMovies = [
     "title": "Priyamanasam",
     "slug": "priyamanasam",
     "overview": "The contemplative journey of Kathakali playwright Unnayi Warrier as he composes his magnum opus Nalacharitham amidst acute emotional struggles.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/priyamanasam.svg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -20539,7 +20539,7 @@ const seedMovies = [
     "title": "Punyakoti",
     "slug": "punyakoti",
     "overview": "An honest, truth-speaking cow promises a hungry tiger she will return to be eaten after nursing her newborn calf, teaching the predator the power of virtue.",
-    "poster": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500",
+    "poster": "/posters/punyakoti.jpg",
     "backdrop": "",
     "releaseYear": 2020,
     "genres": [
@@ -20608,7 +20608,7 @@ const seedMovies = [
     "title": "Ganga Maiya Tohe Piyari Chadhaibo",
     "slug": "ganga-maiya-tohe-piyari-chadhaibo",
     "overview": "A virtuous village woman endures familial trials and vows to offer a yellow chadar to holy mother Ganga to protect her husband and family honor.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/ganga-maiya-tohe-piyari-chadhaibo.svg",
     "backdrop": "",
     "releaseYear": 1963,
     "genres": [
@@ -20677,7 +20677,7 @@ const seedMovies = [
     "title": "Sasura Bada Paisawala",
     "slug": "sasura-bada-paisawala",
     "overview": "A rustic boy and an arrogant wealthy girl fall in love after comedic clashes, forcing the hero to prove his character to her snobbish millionaire father.",
-    "poster": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=500",
+    "poster": "/posters/sasura-bada-paisawala.jpg",
     "backdrop": "",
     "releaseYear": 2004,
     "genres": [
@@ -20744,7 +20744,7 @@ const seedMovies = [
     "title": "Nirahua Hindustani",
     "slug": "nirahua-hindustani",
     "overview": "A naive rural youth travels to Mumbai in search of an ideal wife, saving an heiress from goons and teaching high society the value of rooted values.",
-    "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500",
+    "poster": "/posters/nirahua-hindustani.jpg",
     "backdrop": "",
     "releaseYear": 2014,
     "genres": [
@@ -20810,7 +20810,7 @@ const seedMovies = [
     "title": "Deswa",
     "slug": "deswa-bhojpuri",
     "overview": "Three educated young men in Bihar, disillusioned by political neglect and lack of local job opportunities, take a dangerous shortcut to survival.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/deswa-bhojpuri.jpg",
     "backdrop": "",
     "releaseYear": 2011,
     "genres": [
@@ -20879,7 +20879,7 @@ const seedMovies = [
     "title": "Balam Ji Love You",
     "slug": "balam-ji-love-you",
     "overview": "A cheerful village youth enters a rigorous wrestling championship against an arrogant rival champion to win over his ladylove's traditional father.",
-    "poster": "/posters/you.jpg",
+    "poster": "/posters/balam-ji-love-you.svg",
     "backdrop": "",
     "releaseYear": 2018,
     "genres": [
@@ -20945,7 +20945,7 @@ const seedMovies = [
     "title": "Ishanou",
     "slug": "ishanou",
     "overview": "Tampha lives a peaceful domestic life in the Imphal valley until mystical seizures compel her to leave her family and become an initiate Maibi priestess.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/ishanou.jpg",
     "backdrop": "",
     "releaseYear": 1990,
     "genres": [
@@ -21013,7 +21013,7 @@ const seedMovies = [
     "title": "Matamgi Manipur",
     "slug": "matamgi-manipur",
     "overview": "A traditional joint family in Imphal confronts moral dilemmas and social tensions as modern Western influences collide with indigenous Meitei customs.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/matamgi-manipur.jpg",
     "backdrop": "",
     "releaseYear": 1972,
     "genres": [
@@ -21079,7 +21079,7 @@ const seedMovies = [
     "title": "Loktak Lairembee",
     "slug": "loktak-lairembee",
     "overview": "Tomba, living on floating biomass huts on Loktak Lake traumatized by government eviction, finds an abandoned firearm that transforms his timid psyche.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/loktak-lairembee.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -21146,7 +21146,7 @@ const seedMovies = [
     "title": "Imagi Ningthem",
     "slug": "imagi-ningthem",
     "overview": "A dedicated village schoolteacher in Manipur uncovers the identity of an impoverished illegitimate boy, lovingly embracing him into her household.",
-    "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500",
+    "poster": "/posters/imagi-ningthem.jpg",
     "backdrop": "",
     "releaseYear": 1981,
     "genres": [
@@ -21214,7 +21214,7 @@ const seedMovies = [
     "title": "Habba Khatoon",
     "slug": "habba-khatoon-kashmiri",
     "overview": "Zoon, a humble Kashmiri village girl endowed with an angelic singing voice, catches the heart of Sultan Yousuf Shah Chak, becoming Queen Habba Khatoon.",
-    "poster": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500",
+    "poster": "/posters/habba-khatoon-kashmiri.svg",
     "backdrop": "",
     "releaseYear": 1970,
     "genres": [
@@ -21280,7 +21280,7 @@ const seedMovies = [
     "title": "Mainz Raat",
     "slug": "mainz-raat",
     "overview": "A heartwarming romance revolving around traditional henna-night wedding festivities in Srinagar, testing youthful love against family expectations.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/mainz-raat.svg",
     "backdrop": "",
     "releaseYear": 1964,
     "genres": [
@@ -21346,7 +21346,7 @@ const seedMovies = [
     "title": "Bed No. 26",
     "slug": "bed-no-26",
     "overview": "Patients in ward 26 of a Kashmir valley hospital forge deep human solidarity and share philosophical life reflections as they undergo healing.",
-    "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500",
+    "poster": "/posters/bed-no-26.jpg",
     "backdrop": "",
     "releaseYear": 1976,
     "genres": [
@@ -21411,7 +21411,7 @@ const seedMovies = [
     "title": "In the Shadow of Chinar",
     "slug": "in-the-shadow-of-chinar",
     "overview": "Students at the University of Kashmir use hip hop, poetry, painting, and music to articulate hope, trauma, and identity beneath the chinar trees.",
-    "poster": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500",
+    "poster": "/posters/in-the-shadow-of-chinar.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -21479,7 +21479,7 @@ const seedMovies = [
     "title": "Kalo Pothi: The Black Hen",
     "slug": "kalo-pothi-the-black-hen",
     "overview": "In 2001 northern Nepal during civil unrest, two innocent village boys from different castes set out on a perilous mountain journey to find their stolen hen.",
-    "poster": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500",
+    "poster": "/posters/kalo-pothi-the-black-hen.jpg",
     "backdrop": "",
     "releaseYear": 2015,
     "genres": [
@@ -21546,7 +21546,7 @@ const seedMovies = [
     "title": "White Sun",
     "slug": "white-sun-seto-surya",
     "overview": "When a village elder dies, his anti-regime partisan son returns home, clashing with his royalist brother as they attempt to carry the body down mountain cliffs.",
-    "poster": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500",
+    "poster": "/posters/white-sun-seto-surya.jpg",
     "backdrop": "",
     "releaseYear": 2016,
     "genres": [
@@ -21613,7 +21613,7 @@ const seedMovies = [
     "title": "Loot",
     "slug": "loot-nepali",
     "overview": "A clever mastermind in Kathmandu enlists four desperate, indebted youths to execute a meticulously planned bank robbery within 100 days.",
-    "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=500",
+    "poster": "/posters/loot-nepali.jpg",
     "backdrop": "",
     "releaseYear": 2012,
     "genres": [
@@ -21680,7 +21680,7 @@ const seedMovies = [
     "title": "Darpan Chhaya",
     "slug": "darpan-chhaya",
     "overview": "Two close college friends fall in love with the same vivacious classmate, discovering she harbors a fatal medical secret that will test their devotion.",
-    "poster": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500",
+    "poster": "/posters/darpan-chhaya.jpg",
     "backdrop": "",
     "releaseYear": 2001,
     "genres": [
@@ -21746,7 +21746,7 @@ const seedMovies = [
     "title": "Maitighar",
     "slug": "maitighar",
     "overview": "The emotional journey of a young bride leaving her maternal home, navigating marital duties and safeguarding ancestral honor.",
-    "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500",
+    "poster": "/posters/maitighar.jpg",
     "backdrop": "",
     "releaseYear": 1966,
     "genres": [
